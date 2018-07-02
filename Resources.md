@@ -6,10 +6,11 @@ This Wiki page provides links to useful resources spanning topics from downloadi
   * [R](https://www.r-project.org/)  
   * [RStudio](https://www.rstudio.com/products/rstudio/download/) 
 
-### Useful R Websites 
+### Useful R Websites/Cheatsheets 
   * [Keyboard Shortcuts](https://support.rstudio.com/hc/en-us/articles/200711853-Keyboard-Shortcuts)  
   * [R Style Guide](http://adv-r.had.co.nz/Style.html)  
   * [R Documentation](http://www.rdocumentation.org/)  
+  * [R Markdown Cheetsheet](https://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf)  
 
 ### Books  
   * [An Introduction to R](http://cran.r-project.org/doc/manuals/R-intro.pdf)
