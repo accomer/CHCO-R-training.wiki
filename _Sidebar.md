@@ -3,7 +3,7 @@
 [[Resources]]  
 [[Help]]
 ## Training Documentation
-[[Day 1:]]  
+[[Day 1: Introduction to R]]  
 [[Day 2:]]  
 [[Day 3:]]  
 [[Day 4:]]
