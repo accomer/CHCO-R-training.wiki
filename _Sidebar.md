@@ -1,7 +1,7 @@
 ## R Training Wiki
 [[Home]]  
 [[Resources]]  
-[[Q & A]]
+[[Q&A]]
 ## Training Documentation
 [[Day 1:]]  
 [[Day 2:]]  
