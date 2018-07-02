@@ -17,17 +17,17 @@ To learn more about how to use R! More specifically, after attending this traini
 
 ### Training Schedule 
 
-**Day 1: Introduction to R** 
+**Day 1: Introduction to R**  
 Please see [Wiki sub-page](https://github.com/accomer/CHCO-R-training/wiki/Day-1%3A-Introduction-to-R) for details.  
 
-**Day 2: ** 
+**Day 2:**  
 Please see [Wiki sub-page]() for details . 
 
-**Day 3: ** 
+**Day 3:**  
 Please see [Wiki sub-page]() for details . 
 
-**Day 4: ** 
-Please see [Wiki sub-page]() for details  
+**Day 4:**  
+Please see [Wiki sub-page]() for details .  
 
 Please see [Resources](https://github.com/accomer/CHCO-R-training/wiki/Day-1%3A-Resources) for additional information, code, and documentation.
 
