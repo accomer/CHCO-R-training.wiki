@@ -3,4 +3,5 @@ This site is meant to provide training attendees with a way to get assistance wi
 
 In order to use this resource, please follow this template:  
 
-<span style="color:red">**JS:** How do I download R and RStudio?</span>
+**JS:** How do I download R and RStudio?  
+**Trainer:** No problem, please follow the hyperlinks here: [R](https://www.r-project.org/) and [RStudio](https://www.rstudio.com/). All you need to know is what operating system (i.e. Windows, MacOS, or UNIX) you have.
