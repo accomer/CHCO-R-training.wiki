@@ -9,15 +9,15 @@ To ensure everything is set-up correctly, please complete the following instruct
 ![](https://github.com/accomer/CHCO-R-training/blob/master/images/DB_conn_step1.png)  
   
   2. Once the application is open:  
-    * click _Add_ under the _User DSN_ tab.  
+    * Click _Add_ under the _User DSN_ tab.  
     * You should then be prompted to select a driver. As shown in the image below (Left), select the driver called _Oracle in OraClient 12Home1_ and click _Finish_. After clicking _Finish_ the screen shown below should pop-up.  
-    * As shown in the image (Middle), please add:  
+    * As shown in the image (Right), please add:  
       - Data Source Name: CLTST . 
       - TNS Service Name: cltst. Note, that even though a drop-down window is provided for the _TNS Service Name_ you may need to type in that window directly _cltst_.  
       - User ID: username . 
-    * Once all of the information has been entered you should test the connection. If the test is successful, you should see a window like shown in the figure below (Right) . 
+
 ![](https://github.com/accomer/CHCO-R-training/blob/master/images/DB_conn_step2.png) . 
 
- 3. Your connection was added correctly if you can see the new DNS you just added in the User DSN list (ashown in Figure below).  
+ 3. Once all of the information has been entered you should test the connection. If Your connection was added correctly if you can see the new DNS you just added in the User DSN list (as shown in Figure below).  
 ![](https://github.com/accomer/CHCO-R-training/blob/master/images/DB_conn_step3.png) .  
       
