@@ -1,6 +1,6 @@
 ## R Training Wiki
 [[Home]]  
-[[Resources]]
+[[Resources]]  
 [[Q & A]]
 ## Training Documentation
 [[Day 1:]]  
