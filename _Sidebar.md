@@ -4,6 +4,6 @@
 [[Help]]
 ## Training Documentation
 [[Day 1: Introduction to R]]  
-[[Day 2: Data Wrangling]]  
-[[Day 3:]]  
-[[Day 4:]]
+[[Day 2: Data Structures]]  
+[[Day 3: Data Wrangling]]  
+[[Day 4: Advanced Applications]]
