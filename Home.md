@@ -1,11 +1,11 @@
-## Welcome to the CHCO-R-training Wiki!  
+## CHCO-R-training Wiki  
 
 <img align="left" src="https://i.pinimg.com/736x/b1/ef/e5/b1efe54c1cadebad3b069517529c96a7--programming-humor-computer-programming.jpg" width="200" height="400">
 
 ### Purpose
 This Wiki provides documentation for the 2018 CHCO Research Informatics R Training. To navigate to the different resources used in the training, see the sidebar. This training is meant to provide a brief, but detailed introduction into the R programming language. 
 
-### Intended Participants 
+### Intended Audience 
 No prior experience using R is required, but the training does assume that participants will have experience using another language like [SAS](https://www.sas.com/en_us/home.html) or [SPSS](https://www.ibm.com/products/spss-statistics) as well as experience analyzing health data, specifically data stored in an electronic health record (EHR).
 
 ### Goals
