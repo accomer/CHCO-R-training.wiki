@@ -9,8 +9,6 @@
 **10:45am-11:45am:** [Hands-on Coding Session](#practice)  
 **11:45am-12:00pm:** [Review, Homework (optional), and Closing](#review)  
 
-<span style=“color:red;”> text </span>
-
 ***  
 ## Installing R and RStudio  
 Developers at Statistical tools for high-throughput data analysis (STHDA) have put together a really informative guide to installing R and RStudio on Windows, Mac OSX, and Linux. If anyone is stuck or has not yet installed R or RStudio, please go [here](http://www.sthda.com/english/wiki/installing-r-and-rstudio-easy-r-programming). 
@@ -22,6 +20,29 @@ Developers at Statistical tools for high-throughput data analysis (STHDA) have p
   * [Homework](#homework)  
   
 ### Introduction  
+"R is an integrated suite of software facilities for data manipulation, simulation, calculation
+and graphical display. It handles and analyzes data very effectively and it contains a suite of
+operators for calculations on arrays and matrices. In addition, it has the graphical capabilities
+for very sophisticated graphs and data displays. Finally, it is an elegant, object-oriented
+programming language".<sup>1</sup>  
+
+The R project was started in 1995 by Robert Gentleman and Ross Ihaka at the University of Auckland. R is an open-source implementation of the S programming language, which was developed by Bell labs in the 70s.<sup>1</sup> Since its development, the popularity of R has continued to grow, quickly becoming one of the most popular languages for Data Science. A 2017 industry-wide survey conducted by kaggle<sup>2</sup> found that R was the second most commonly utilized language (59.2% of respondents).  
+
+![](http://revolution-computing.typepad.com/.a/6a010534b1db25970b01b8d2b9c777970c-800wi)  
+
+Similarly, a recent poll by Stack Overflow staff found that of all of the languages that are post about R is the least disliked.<sup>3</sup> The author's determined this by measuring the number of tags user's categorized as "liked" or "disliked". Among the least-disliked languages are R, Rust, and Typescript, which are the also the fastest growing.  
+
+![](https://zgab33vy595fw5zq-zippykid.netdna-ssl.com/wp-content/uploads/2017/10/languages-1-900x675.png)  
+
+Given this popularity, I hope that you are excited that you will be learning more about it. The first part of this training will focus on familiarizing you with the language and how to interact with it via RStudio. It will also provide you with some low-level details on how code is processed, something that is important to know when you plan to use R to analyze big data.  
+
+#### The R Environment  
+While we don't need an Integrative Development Environment, like RStudio, to use R there are a lot of reasons why we might want to use one.   
+
+[![Everything Is AWESOME](https://i.ytimg.com/vi/n3uue28FD0w/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLB4Kgd1MjG4_jp1ykstJBumtAZJOQ)](https://vimeo.com/97166163 "RStudio") 
+
+#### How R Works  
+R is an interpreted language, not a compiled programming language. This means that lines of codes executed as commands are interpreted without needing to be compiled (e.g. C, Java or GO). R uses a simple scripting syntax
 
 ***  
 **BREAK**  
@@ -35,4 +56,12 @@ Code for this session can be downloaded [here]().
 ### Review  
 
 ***  
-### Homework
+### Homework  
+
+
+
+***  
+#### References  
+  1. Owen WJ (2010). [The R Guide](https://cran.r-project.org/doc/contrib/Owen-TheRGuide.pdf) 
+  2. Kaggle (2017). [2017 The State of Data Science & Machine Learning](https://www.kaggle.com/surveys/2017) 
+  3. Robinson D (2017). [What are the Most Disliked Programming Languages?](https://stackoverflow.blog/2017/10/31/disliked-programming-languages/)
