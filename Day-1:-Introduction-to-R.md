@@ -71,6 +71,7 @@ Below, I have included a link to a short video which provides a brief overview o
 R is an interpreted language, not a compiled programming language. This means that lines of codes executed as commands are interpreted without needing to be compiled (e.g. C, Java or GO). R uses a simple scripting syntax . 
 -show how to open a new script
 -show how to run a line of code
+-how to install a new library
 -show how to get help on a function
 
 
@@ -81,7 +82,8 @@ R is an interpreted language, not a compiled programming language. This means th
   
 ### Practice  
 Introduce swirl and ask that everyone downloads the gist file that will tell them about packrat and help them install swirl dependencies
--GO through swirl lesson "The R Programming Language"
+-in gist file put packrat and here you can remind about aliasing
+-GO through swirl lesson "The R Programming Language" --> then list the order of the lessons that they should complete
 
 
 ***  
