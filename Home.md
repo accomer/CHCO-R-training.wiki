@@ -17,17 +17,13 @@ To learn more about how to use R! More specifically, after attending this traini
 
 ### Training Schedule 
 
-**Day 1: Introduction to R**  
-Please see [Wiki sub-page](https://github.com/accomer/CHCO-R-training/wiki/Day-1%3A-Introduction-to-R) for details.  
+**Day 1: [Introduction to R](https://github.com/accomer/CHCO-R-training/wiki/Day-1%3A-Introduction-to-R)**
 
-**Day 2: Data Wrangling**  
-Please see [Wiki sub-page](https://github.com/accomer/CHCO-R-training/wiki/Day-2%3A-Data-Wrangling) for details . 
+**Day 2: [Data Wrangling](https://github.com/accomer/CHCO-R-training/wiki/Day-2%3A-Data-Wrangling)** 
 
-**Day 3: Data Manipulation and Exploratory Analysis**  
-Please see [Wiki sub-page](https://github.com/accomer/CHCO-R-training/wiki/Day-3%3A-Data-Manipulation) for details . 
+**Day 3: [Data Manipulation and Exploratory Analysis](https://github.com/accomer/CHCO-R-training/wiki/Day-3%3A-Data-Manipulation)** 
 
-**Day 4: Advanced Applications and Statistical Inference**  
-Please see [Wiki sub-page](https://github.com/accomer/CHCO-R-training/wiki/Day-4%3A-Advanced-Applications) for details .  
+**Day 4: [Advanced Applications and Statistical Inference](https://github.com/accomer/CHCO-R-training/wiki/Day-4%3A-Advanced-Applications)**  
 
 Please see [Resources](https://github.com/accomer/CHCO-R-training/wiki/Day-1%3A-Resources) for additional information, code, and documentation.
 
