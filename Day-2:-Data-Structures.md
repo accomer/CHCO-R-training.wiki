@@ -1,6 +1,12 @@
 Need to fill in what this day is about...  
 
 
+
+#### Reproducible Projects and Code  
+Talk here about SessionInfo() and also talk about Packrat and how to use it. https://rstudio.github.io/packrat/walkthrough.html 
+- using gist: https://gist.github.com/
+-using R dput()
+-integrating GIT
 ***
 
 ### Connecting to an Oracle Database
