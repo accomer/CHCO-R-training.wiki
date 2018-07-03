@@ -19,12 +19,15 @@ Developers at Statistical tools for high-throughput data analysis (STHDA) have p
   * [Review](#review)  
   * [Homework](#homework)  
   
-### Introduction  
+## Introduction  
 
-#### Covered Topics:  
+### Table of Contents:  
+  * [Brief History](#brief-history)
   * [The R Environment](#the-r-environment)  
   * [How R Works](#how-r-works)  
-  
+  * [Reproducible Projects and Code](#reproducible-projects-and-code)  
+
+#### Brief History  
 "R is an integrated suite of software facilities for data manipulation, simulation, calculation
 and graphical display. It handles and analyzes data very effectively and it contains a suite of
 operators for calculations on arrays and matrices. In addition, it has the graphical capabilities
@@ -42,39 +45,56 @@ Similarly, a recent poll by Stack Overflow staff found that of all of the langua
 Given this popularity, I hope that you are excited that you will be learning more about it. The first part of this training will focus on familiarizing you with the language and how to interact with it via RStudio. It will also provide you with some low-level details on how code is processed, something that is important to know when you plan to use R to analyze big data.  
 
 #### The R Environment  
-While we don't need an Integrative Development Environment (IDE), like RStudio, to use R there are a lot of reasons why we might want to use one. Below, I have listed some important features of an IDE.  
+While we don't need an Integrative Development Environment (IDE), like RStudio, to use R there are a lot of reasons why we might want to use one. Below, I have shown a screenshot of RStudio and have listed some important features.  
+  
+![](https://github.com/accomer/CHCO-R-training/blob/master/images/RStudio_1.png)
 
   * **What is an IDE?**  
     - An application that that provides a comprehensive suite of features that make programming and software development easier.  
   * **What are the components of an IDE?**  
-    - As shown in the figure below, the RStudio IDE consists of four different components:  
-      1. _Editor_: This component is where the scripts are created and contain written code. When using R, you can create an R script, R Notebook, or an R Markdown file.  
-      2. _Environment_: This component contains information about the workspace (i.e. variables and data structures that were created during the current session). 
-![](https://github.com/accomer/CHCO-R-training/blob/master/images/RStudio_1.png)
+    - As shown in the figure above, the RStudio IDE consists of four different components:    
+      1. **_Source Editor_:** This component is where the scripts are created and contain written code. When using R, you can create an R script, R Notebook, or an R Markdown file. Later, we will talk about how this component is used to open or create new files.  
+      2. **_Environment_:** This component contains information about the workspace (i.e. variables and data structures that were created during the current session).  
+      3. **_Console_:** Console is where you can run a single or multiple lines of code. Next to the console you have a _Terminal_ tab. This terminal can be used as expected. There are several nice shortcuts that are built to make it easier to work with the console:  
+         + **Ctrl+1** — Move focus to the Source Editor  
+         + **Ctrl+2** — Move focus to the Console  
+         + **Ctrl+L** — Clear the Console  
+         + **Esc** — Interrupt  
+      4. **_Help/Plot/Files/Packages_:** This component is important and contains functionality that is important for installing packages, viewing plots, and obtaining documentation on functions from different libraries.
 
-Below, I have included a link to a short video which provides a brief overview of the features of RStudio. Let's take a brief pause to watch it before moving on.   
+Shortcuts for the Console and Source components can be found [here](https://support.rstudio.com/hc/en-us/articles/200711853).  
+
+Below, I have included a link to a short video which provides a brief overview of the features of RStudio. Let's take a brief pause to watch it before moving on. Hopefully, the video gave you a good idea of why we want to use an IDE like RStudio when interacting with R.  
 
 [![Everything Is AWESOME](https://i.ytimg.com/vi/n3uue28FD0w/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLB4Kgd1MjG4_jp1ykstJBumtAZJOQ)](https://vimeo.com/97166163 "RStudio")  
 
-Hopefully, the video gave you a good idea of why we want to use an IDE like RStudio when interacting with R. Just to reitera
-
 #### How R Works  
-R is an interpreted language, not a compiled programming language. This means that lines of codes executed as commands are interpreted without needing to be compiled (e.g. C, Java or GO). R uses a simple scripting syntax
+R is an interpreted language, not a compiled programming language. This means that lines of codes executed as commands are interpreted without needing to be compiled (e.g. C, Java or GO). R uses a simple scripting syntax . 
+-show how to open a new script
+-show how to run a line of code
+-show how to get help on a function
+
+
 
 ***  
 **BREAK**  
 ***  
   
 ### Practice  
-Code for this session can be downloaded [here]().
+Introduce swirl and ask that everyone downloads the gist file that will tell them about packrat and help them install swirl dependencies
+-GO through swirl lesson "The R Programming Language"
 
 
 ***  
 ### Review  
+Congratulations! 🎉 You have completed the first day of the R training. From today's training you should have a good understanding of the following:  
+  1. Who developed R and what it is and can be used for  
+  2. What RStudio is and why it's a a resource worth learning  
+  3. 
 
 ***  
 ### Homework  
-
+Not mandatory, but there are folks interested in getting extra experience, please complete the swirl lession called "Open Intro"
 
 
 ***  
