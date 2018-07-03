@@ -20,6 +20,11 @@ Developers at Statistical tools for high-throughput data analysis (STHDA) have p
   * [Homework](#homework)  
   
 ### Introduction  
+
+#### Covered Topics:  
+  * [The R Environment](#the-r-environment)  
+  * [How R Works](#how-r-works)  
+  
 "R is an integrated suite of software facilities for data manipulation, simulation, calculation
 and graphical display. It handles and analyzes data very effectively and it contains a suite of
 operators for calculations on arrays and matrices. In addition, it has the graphical capabilities
@@ -37,9 +42,11 @@ Similarly, a recent poll by Stack Overflow staff found that of all of the langua
 Given this popularity, I hope that you are excited that you will be learning more about it. The first part of this training will focus on familiarizing you with the language and how to interact with it via RStudio. It will also provide you with some low-level details on how code is processed, something that is important to know when you plan to use R to analyze big data.  
 
 #### The R Environment  
-While we don't need an Integrative Development Environment, like RStudio, to use R there are a lot of reasons why we might want to use one.   
+While we don't need an Integrative Development Environment (IDE), like RStudio, to use R there are a lot of reasons why we might want to use one. Below, I have included a link to a short video which provides a brief overview of the features of RStudio. Let's take a brief pause to watch it before moving on.   
 
-[![Everything Is AWESOME](https://i.ytimg.com/vi/n3uue28FD0w/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLB4Kgd1MjG4_jp1ykstJBumtAZJOQ)](https://vimeo.com/97166163 "RStudio") 
+[![Everything Is AWESOME](https://i.ytimg.com/vi/n3uue28FD0w/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLB4Kgd1MjG4_jp1ykstJBumtAZJOQ)](https://vimeo.com/97166163 "RStudio")  
+
+Hopefully, the video gave you a good idea of why we want to use an IDE like RStudio when using R.
 
 #### How R Works  
 R is an interpreted language, not a compiled programming language. This means that lines of codes executed as commands are interpreted without needing to be compiled (e.g. C, Java or GO). R uses a simple scripting syntax
