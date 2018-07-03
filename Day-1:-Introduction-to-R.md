@@ -33,20 +33,20 @@ operators for calculations on arrays and matrices. In addition, it has the graph
 for very sophisticated graphs and data displays. Finally, it is an elegant, object-oriented
 programming language".<sup>1</sup>  
 
-The R project was started in 1995 by Robert Gentleman and Ross Ihaka at the University of Auckland. R is an open-source implementation of the S programming language, which was developed by Bell labs in the 70s.<sup>1</sup> Since its development, the popularity of R has continued to grow, quickly becoming one of the most popular languages for Data Science. A 2017 industry-wide survey conducted by kaggle<sup>2</sup> found that R was the second most commonly utilized language (59.2% of respondents).  
+The R project was started in 1995 by Robert Gentleman and Ross Ihaka at the University of Auckland. R is an open-source implementation of the S programming language, which was developed by Bell labs in the 70s.<sup>1</sup> Since its development, the popularity of R has continued to grow, quickly becoming one of the most popular languages for Data Science. As shown in [Figure](http://revolution-computing.typepad.com/.a/6a010534b1db25970b01b8d2b9c777970c-800wi) below, a 2017 industry-wide survey conducted by kaggle<sup>2</sup> found that R was the second most commonly utilized language (59.2% of respondents).  
 
-![](http://revolution-computing.typepad.com/.a/6a010534b1db25970b01b8d2b9c777970c-800wi)  
+![Figure 1](http://revolution-computing.typepad.com/.a/6a010534b1db25970b01b8d2b9c777970c-800wi)  
 
-Similarly, a recent poll by Stack Overflow staff found that of all of the languages that are post about R is the least disliked.<sup>3</sup> The author's determined this by measuring the number of tags user's categorized as "liked" or "disliked". Among the least-disliked languages are R, Rust, and Typescript, which are the also the fastest growing.  
+Similarly, a recent poll by Stack Overflow staff found that of all of the languages that are post about R is the least disliked.<sup>3</sup> The author's determined this by measuring the number of tags user's categorized as "liked" or "disliked". Among the least-disliked languages are R, Rust, and Typescript, which are the also the fastest growing (see [Figure](https://zgab33vy595fw5zq-zippykid.netdna-ssl.com/wp-content/uploads/2017/10/languages-1-900x675.png) below).  
 
-![](https://zgab33vy595fw5zq-zippykid.netdna-ssl.com/wp-content/uploads/2017/10/languages-1-900x675.png)  
+![Figure 2](https://zgab33vy595fw5zq-zippykid.netdna-ssl.com/wp-content/uploads/2017/10/languages-1-900x675.png)  
 
 Given this popularity, I hope that you are excited that you will be learning more about it. The first part of this training will focus on familiarizing you with the language and how to interact with it via RStudio. It will also provide you with some low-level details on how code is processed, something that is important to know when you plan to use R to analyze big data.  
 
 #### The R Environment  
 While we don't need an Integrative Development Environment (IDE), like RStudio, to use R there are a lot of reasons why we might want to use one. Below, I have shown a screenshot of RStudio and have listed some important features.  
   
-![](https://github.com/accomer/CHCO-R-training/blob/master/images/RStudio_1.png)
+![Figure 3](https://github.com/accomer/CHCO-R-training/blob/master/images/RStudio_1.png)
 
   * **What is an IDE?**  
     - An application that that provides a comprehensive suite of features that make programming and software development easier.  
@@ -68,12 +68,39 @@ Below, I have included a link to a short video which provides a brief overview o
 [![Everything Is AWESOME](https://i.ytimg.com/vi/n3uue28FD0w/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLB4Kgd1MjG4_jp1ykstJBumtAZJOQ)](https://vimeo.com/97166163 "RStudio")  
 
 #### How R Works  
-R is an interpreted language, not a compiled programming language. This means that lines of codes executed as commands are interpreted without needing to be compiled (e.g. C, Java or GO). R uses a simple scripting syntax . 
--show how to open a new script
--show how to run a line of code
--how to install a new library
--show how to get help on a function
+R is an interpreted language, not a compiled programming language. This means that lines of codes are interpreted without needing to be compiled (e.g. C, Java or GO). R uses a simple scripting syntax which makes it easy to write programs. Before diving right into the coding, there are a few more general topics that are important to discuss: Setting up an R Project, Scripts and Notebooks, Executing Code, Installing and Loading Libraries, and how to get information on what a function does within a library. Each of these topics will be reviewed below.  
 
+##### Setting up an R Project  
+An [R Project](https://support.rstudio.com/hc/en-us/articles/200526207-Using-Projects) is a way to organize and store information related to an analysis. More often than not, a single R Project is associated with a directory that contains all of the scripts, data, and other documents that are needed to complete an analysis. 
+
+A new project is created by opening R studio and selecting **File** then **Create Project**, from the file menu. When following these instructions, the window shown below will appear. See [Figure](http://www.rstudio.com/images/docs/projects_new.png) below.  
+
+![Figure 4](http://www.rstudio.com/images/docs/projects_new.png)  
+
+From this window the user can either create a new project in a _New Directory_ or create a new project in an _Existing Directory_. Also shown, there is an option for _Version Control_, this is important and will be discussed further on [Day 3](https://github.com/accomer/CHCO-R-training/wiki/Day-3%3A-Data-Manipulation). Once a new project is created a window, with the four components discussed under the [The R Environment](#the-r-environment) section will appear. Although there is no rule about how to best organize an analysis, I prefer to create a single project for each analysis as this provides me with a clean and easy way to keep all of the information organized. We will discuss this idea more in depth during [Day 2](https://github.com/accomer/CHCO-R-training/wiki/Day-3%3A-Data-Wrangling) of training.
+
+##### Scripts and Notebooks  
+Once we have created a project we then need to create scripts. In RStudio, you have a few options for how to do this. If creating an R Package or if wanting to source multiple scripts to a main file, I would recommending using an R script. If you are creating a single standalone script (e.g. a primary script or main file or just a single script), I would recommend using an [R Notebook](https://bookdown.org/yihui/rmarkdown/notebook.html) (which is an R Markdown file with chunks that can be independently executed). It is also possible to use an R Markdown file, but our purposes we will focus exclusively on using Notebooks. As shown in the [Figure](https://d33wubrfki0l68.cloudfront.net/6c8488fd88918d3c1ccac03cb22b66c4cb011809/a9f2f/lesson-images/code-1-options.png) below, an R Notebook looks an awful lot like a [Jupyter Notebook](http://jupyter.org/).  
+
+![Figure 5](https://d33wubrfki0l68.cloudfront.net/6c8488fd88918d3c1ccac03cb22b66c4cb011809/a9f2f/lesson-images/code-1-options.png)  
+
+R Notebooks are an example of Literate Programming.<sup>4</sup> All that means is that the R Notebook includes written natural language that is intermixed with chunks of source code and output. This is an important feature that increases the reproducibility of the code and program contained within the Notebook. As shown in the Figure above, the Notebook consists of Markdown fields and code chunks. 
+
+##### Executing Code  
+Now that you have an idea where and what to write your R code in you now need to learn how to execute the code that you have written.
+- explain the difference between "=" and "<-" for variable assignment
+- give the IDE and keyboard shortcut ways to run a line of code
+
+##### Installing and Loading Libraries  
+-explain what a library is and why we need them
+- link t the R library repo
+-provide a code chunk that demonstrates how to install and load a library
+-screen shot of expected output
+
+##### Accessing Function Documentation  
+-explain what a function in a library is
+-provide a code chunk that shows how to get help information
+-provide a screenshot of what the documentation looks like
 
 
 ***  
@@ -82,7 +109,9 @@ R is an interpreted language, not a compiled programming language. This means th
   
 ### Practice  
 Introduce swirl and ask that everyone downloads the gist file that will tell them about packrat and help them install swirl dependencies
--in gist file put packrat and here you can remind about aliasing
+-have everyone create a project in a directory dedicated to this training
+-have them open your gist file and run it in a new R Notebook (or just have them download and open an R Notebook with the pre-made code (MAKE A DECISION ON THIS)
+-in gist file put packrat and here you can remind about aliasing and this gist will also include the code that they need to install the library to the right location
 -GO through swirl lesson "The R Programming Language" --> then list the order of the lessons that they should complete
 
 
@@ -102,4 +131,5 @@ Not mandatory, but there are folks interested in getting extra experience, pleas
 #### References  
   1. Owen WJ (2010). [The R Guide](https://cran.r-project.org/doc/contrib/Owen-TheRGuide.pdf) 
   2. Kaggle (2017). [2017 The State of Data Science & Machine Learning](https://www.kaggle.com/surveys/2017) 
-  3. Robinson D (2017). [What are the Most Disliked Programming Languages?](https://stackoverflow.blog/2017/10/31/disliked-programming-languages/)
+  3. Robinson D (2017). [What are the Most Disliked Programming Languages?](https://stackoverflow.blog/2017/10/31/disliked-programming-languages/)  
+  4. Xie Y, Allaire JJ, Grolemund (2018). [R Markdown](https://bookdown.org/yihui/rmarkdown/)
