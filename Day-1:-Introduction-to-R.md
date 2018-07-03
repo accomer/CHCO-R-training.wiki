@@ -25,7 +25,6 @@ Developers at Statistical tools for high-throughput data analysis (STHDA) have p
   * [Brief History](#brief-history)
   * [The R Environment](#the-r-environment)  
   * [How R Works](#how-r-works)  
-  * [Reproducible Projects and Code](#reproducible-projects-and-code)  
 
 #### Brief History  
 "R is an integrated suite of software facilities for data manipulation, simulation, calculation
@@ -77,7 +76,7 @@ R is an interpreted language, not a compiled programming language. This means th
 
 
 ***  
-**BREAK**  
+**BREAK:** Please take a 15 minute break to stretch your legs and use the restroom. When we come back we will be jumping right into coding! 😄 👍 👩‍💻 👨‍💻   
 ***  
   
 ### Practice  
