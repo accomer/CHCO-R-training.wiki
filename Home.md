@@ -20,14 +20,14 @@ To learn more about how to use R! More specifically, after attending this traini
 **Day 1: Introduction to R**  
 Please see [Wiki sub-page](https://github.com/accomer/CHCO-R-training/wiki/Day-1%3A-Introduction-to-R) for details.  
 
-**Day 2:**  
-Please see [Wiki sub-page]() for details . 
+**Day 2: Data Wrangling**  
+Please see [Wiki sub-page](https://github.com/accomer/CHCO-R-training/wiki/Day-2%3A-Data-Wrangling) for details . 
 
-**Day 3:**  
-Please see [Wiki sub-page]() for details . 
+**Day 3: Data Manipulation**  
+Please see [Wiki sub-page](https://github.com/accomer/CHCO-R-training/wiki/Day-3%3A-Data-Manipulation) for details . 
 
-**Day 4:**  
-Please see [Wiki sub-page]() for details .  
+**Day 4: Advanced Applications**  
+Please see [Wiki sub-page](https://github.com/accomer/CHCO-R-training/wiki/Day-4%3A-Advanced-Applications) for details .  
 
 Please see [Resources](https://github.com/accomer/CHCO-R-training/wiki/Day-1%3A-Resources) for additional information, code, and documentation.
 
