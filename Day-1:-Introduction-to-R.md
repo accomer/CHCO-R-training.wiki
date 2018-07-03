@@ -1,4 +1,4 @@
-CHCO R Training - DAY 1
+## CHCO R Training - DAY 1
 ***  
 
 ## Schedule  
@@ -8,6 +8,8 @@ CHCO R Training - DAY 1
 **10:30-10:45am:** Break  
 **10:45am-11:45am:** [Hands-on Coding Session](#practice)  
 **11:45am-12:00pm:** [Review, Homework (optional), and Closing](#review)  
+
+<span style=“color:red;”> text </span>
 
 ***  
 ## Installing R and RStudio  
