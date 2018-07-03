@@ -42,11 +42,21 @@ Similarly, a recent poll by Stack Overflow staff found that of all of the langua
 Given this popularity, I hope that you are excited that you will be learning more about it. The first part of this training will focus on familiarizing you with the language and how to interact with it via RStudio. It will also provide you with some low-level details on how code is processed, something that is important to know when you plan to use R to analyze big data.  
 
 #### The R Environment  
-While we don't need an Integrative Development Environment (IDE), like RStudio, to use R there are a lot of reasons why we might want to use one. Below, I have included a link to a short video which provides a brief overview of the features of RStudio. Let's take a brief pause to watch it before moving on.   
+While we don't need an Integrative Development Environment (IDE), like RStudio, to use R there are a lot of reasons why we might want to use one. Below, I have listed some important features of an IDE.  
+
+  * **What is an IDE?**  
+    - An application that that provides a comprehensive suite of features that make programming and software development easier.  
+  * **What are the components of an IDE?**  
+    - As shown in the figure below, the RStudio IDE consists of four different components:  
+      1. _Editor_: This component is where the scripts are created and contain written code. When using R, you can create an R script, R Notebook, or an R Markdown file.  
+      2. _Environment_: This component contains information about the workspace (i.e. variables and data structures that were created during the current session). 
+![](https://github.com/accomer/CHCO-R-training/blob/master/images/RStudio_1.png)
+
+Below, I have included a link to a short video which provides a brief overview of the features of RStudio. Let's take a brief pause to watch it before moving on.   
 
 [![Everything Is AWESOME](https://i.ytimg.com/vi/n3uue28FD0w/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLB4Kgd1MjG4_jp1ykstJBumtAZJOQ)](https://vimeo.com/97166163 "RStudio")  
 
-Hopefully, the video gave you a good idea of why we want to use an IDE like RStudio when using R.
+Hopefully, the video gave you a good idea of why we want to use an IDE like RStudio when interacting with R. Just to reitera
 
 #### How R Works  
 R is an interpreted language, not a compiled programming language. This means that lines of codes executed as commands are interpreted without needing to be compiled (e.g. C, Java or GO). R uses a simple scripting syntax
