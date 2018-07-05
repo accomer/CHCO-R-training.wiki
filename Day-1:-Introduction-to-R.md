@@ -7,7 +7,7 @@
 **9:30-10:30am:** [Introduction to R Lecture](#introduction)  
 **10:30-10:45am:** Break  
 **10:45am-11:45am:** [Hands-on Coding Session](#practice)  
-**11:45am-12:00pm:** [Review, Homework (optional), and Closing](#review)  
+**11:45am-12:00pm:** [Review, Homework, and Closing](#review)  
 
 ***  
 ## Installing R and RStudio  
@@ -143,27 +143,28 @@ Finally, you can also search for packages or functions directly using the [R Doc
   
 ### Practice  
 Now that you have been exposed to R and RStudio, it's time to start coding! To make this process more fun, I am going to have you use [swirl](https://swirlstats.com/). swirl is an interactive framework that teaches you how to code in R by coding in R! Before we can get started I need you to do a few things. Please follow the steps that are described below.  
-  1. Please create a new directory (in whatever location you prefer) for this training and call it **"CHCO_R_Training"**  
-  2. Then, open RStudio and create a new Project within this directory  
-  3. Once you have created this Project, please open a new R Notebook file and save it as **"swirl_training"**. Please take a few minutes to customize your R Notebook to you. What I mean is, change the title to whatever you would like and then delete all other text from the document. When you are done with this, please have the Notebook  
-  4. Open a browser and arrange your desktop so that you can see both the browser window and RStudio  
-  5. Access the gist document and paste it into your Notebook two lines under the heading. For an example, see the screenshot below ADD SCREENSHOT. 
-  6. _We will pause briefly here so I can introduce some basic functionality of the Notebook necessary to complete the swirl training_ 
-  7. Please run each of the lines of code in the Gist script  ADD GIST
-  8. Once everything has been run you are ready to start swirl training. We will begin by accessing the **"The R Programming Environment"** lesson. To do that, please enter the lines of code shown below and follow the prompt. 
+  1. Please create a new directory (in whatever location you prefer) for this training and call it **"CHCO_R_Training"**.  
+  2. Then, open RStudio and create a new Project within this directory.  
+  3. Once you have created this Project, please open a new R Notebook file and save it as **"swirl_training"**. Please take a few minutes to customize your R Notebook to you. What I mean is, change the title to whatever you would like and then delete all other text from the document.  
+  4. Open a browser and arrange your desktop so that you can see both the browser window and RStudio.  
+  5. Access the code via this [GithubGist](https://gist.github.com/callahantiff/570ec1d8bba1468f2bc98f3d9992c995) and paste it into your Notebook two lines under the heading. 
+  6. _We will pause briefly here so I can introduce some basic functionality of the Notebook necessary to complete the swirl training_. 
+  7. Once everything has been run you are ready to start swirl training. We will begin by accessing the **"The R Programming Environment"** lesson. To do that, please enter the lines of code shown below and follow the prompt. 
 
 ```R
 # start swirl
 swirl() 
 ```   
 After you have selected the **"The R Programming Environment"** lesson, you will see 15 different selections. Today, we will focus on completing the following lessons in this order:  
-  * Workspace and Files  
-  * Basic Building Blocks  
-  * Sequences of Numbers  
-  * Vectors  
-  * Subsetting Vectors  
-  * Matrices and Data Frames 
-  * Missing Values  
+  - [ ] Workspace and Files  
+  - [ ] Basic Building Blocks  
+  - [ ] Sequences of Numbers  
+  - [ ] Vectors  
+  - [ ] Subsetting Vectors  
+  - [ ] Matrices and Data Frames 
+  - [ ] Missing Values  
+
+Please note that after you finish each sub-lesson you will be asked "Would you like to receive credit for completing this course on Coursera.org?". Please select "No" as you are not signed up for Coursera credit. If you are interested in obtaining this credit at a later date, more information can be found [here](https://www.coursera.org/courses?languages=en&query=r+programming&userQuery=r+programming). 
 
 ***  
 ### Review  
@@ -174,7 +175,7 @@ Congratulations! 🎉 You have completed the first day of the R training. From t
 
 ***  
 ### Homework  
-Not mandatory, but there are folks interested in getting extra experience, please complete the swirl lession called "Open Intro"
+Not mandatory, but any of the swirl lessons listed above that are not finished during the training.
 
 
 ***  
