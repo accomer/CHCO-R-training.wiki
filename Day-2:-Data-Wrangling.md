@@ -60,20 +60,36 @@ To ensure everything is set-up correctly, please complete the following instruct
 ***  
   
 ### Practice  
--GO through swirl lesson "The R Programming Language" --> then list the order of the lessons that they should complete
+Before diving back into swirl, I'd like everyone to focus on establishing a connection to the **Clarity Test Database (CLTST)**, as described in the [Database Connections](#database-connections) section above. 
 
+Yesterday, you were asked to complete seven sub-lessons from the **"The R Programming Environment"** lesson. If you were unable to finish that material, please do that before beginning the material for today's training.  
+
+Today, you will accessing the **"The R Programming Environment"** lesson. To do that, please enter the lines of code shown below and follow the prompt. 
+
+```R
+# start swirl
+swirl() 
+```   
+After you have selected the **"The R Programming Environment"** lesson, you will see 15 different selections. Today, we will focus on completing the following lessons in this order:  
+  - [ ] Looking at Data  
+  - [ ] Reading Tabular Data  
+  - [ ] Data Manipulation  
+  - [ ] Text Manipulation Functions  
+  - [ ] Regular Expressions  
+  - [ ] Logic  
+
+Please note that after you finish each sub-lesson you will be asked "Would you like to receive credit for completing this course on Coursera.org?". Please select "No" as you are not signed up for Coursera credit. If you are interested in obtaining this credit at a later date, more information can be found [here](https://www.coursera.org/courses?languages=en&query=r+programming&userQuery=r+programming). 
 
 ***  
 ### Review  
-Congratulations! 🎉 You have completed the first day of the R training. From today's training you should have a good understanding of the following:  
-  1. Who developed R and what it is and can be used for  
-  2. What RStudio is and why it's a a resource worth learning  
-  3. 
+Congratulations! 🎉 You have completed the second day of the R training. From today's training you should have a good understanding of the following:  
+  1. How to read different kinds of data into R  
+  2. How to write data created in R to your working space directory 
+  3. How to set-up a database connection and query it
 
 ***  
 ### Homework  
-Not mandatory, but there are folks interested in getting extra experience, please complete the swirl lession called "Open Intro"
-
+Not mandatory, but any of the swirl lessons listed above that are not finished during the training.
 
 ***  
 #### References  
