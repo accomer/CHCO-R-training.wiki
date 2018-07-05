@@ -1,5 +1,6 @@
 ## CHCO R Training - DAY 1
 ***  
+Today's training will provide an overview of R and RStudio and requires no prior knowledge of R. The training is designed to provide a mix of instructor-led teaching and hands-on coding. This training provides the first day of material for a four day training.    
 
 ## Schedule  
 **9:00-9:15am:** Introductions + Training Overview  
