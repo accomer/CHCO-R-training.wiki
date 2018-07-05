@@ -5,6 +5,7 @@ This site is meant to provide training attendees with a way to get assistance wi
 One of the best reasons to use R is that a giant community of like-minded individuals are using R. Any issues that come up or any questions you have are likely to have already been discussed/answered online. Below you will find a list of some websites where you can get help.
  
   * [Stack Overflow](https://stackoverflow.com/questions/tagged/r)  
+  * [CrossValidated](http://stats.stackexchange.com/)  
 
 ***  
 ### Question + Answer Forum  
