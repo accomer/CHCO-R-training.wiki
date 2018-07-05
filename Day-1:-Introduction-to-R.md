@@ -11,7 +11,7 @@
 
 ***  
 ## Installing R and RStudio  
-Developers at Statistical tools for high-throughput data analysis (STHDA) have put together a really informative guide to installing R and RStudio on Windows, Mac OSX, and Linux. If anyone is stuck or has not yet installed R or RStudio, please go [here](http://www.sthda.com/english/wiki/installing-r-and-rstudio-easy-r-programming). 
+Developers at Statistical tools for high-throughput data analysis have put together a really informative guide to installing R and RStudio on Windows, Mac OSX, and Linux. If anyone is stuck or has not yet installed R or RStudio, please go [here](http://www.sthda.com/english/wiki/installing-r-and-rstudio-easy-r-programming). 
 
 ## Training Material  
   * [Introduction](#introduction)  
@@ -65,7 +65,7 @@ Shortcuts for the Console and Source components can be found [here](https://supp
 
 Below, I have included a link to a short video which provides a brief overview of the features of RStudio. Let's take a brief pause to watch it before moving on. Hopefully, the video gave you a good idea of why we want to use an IDE like RStudio when interacting with R.  
 
-[![Everything Is AWESOME](https://i.ytimg.com/vi/n3uue28FD0w/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLB4Kgd1MjG4_jp1ykstJBumtAZJOQ)](https://vimeo.com/97166163 "RStudio")  
+<p><a href="https://vimeo.com/97166163"><img src="https://i.ytimg.com/vi/n3uue28FD0w/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLB4Kgd1MjG4_jp1ykstJBumtAZJOQ" width="400" height="225" style="width: 400px; height: 225px;"></a></p><p><a href="https://www.rstudio.com/products/RStudio/">RStudio</a></p>
 
 #### How R Works  
 R is an interpreted language, not a compiled programming language. This means that lines of codes are interpreted without needing to be compiled (e.g. C, Java or GO). R uses a simple scripting syntax which makes it easy to write programs. Before diving right into the coding, there are a few more general topics that are important to discuss: Setting up an R Project, Scripts and Notebooks, Executing Code, Installing and Loading Libraries, and how to get information on what a function does within a library. Each of these topics will be reviewed below.  
@@ -84,7 +84,9 @@ Once we have created a project we then need to create scripts. In RStudio, you h
 
 ![Figure 5](https://d33wubrfki0l68.cloudfront.net/6c8488fd88918d3c1ccac03cb22b66c4cb011809/a9f2f/lesson-images/code-1-options.png)  
 
-R Notebooks are an example of Literate Programming.<sup>4</sup> All that means is that the R Notebook includes written natural language that is intermixed with chunks of source code and output. This is an important feature that increases the reproducibility of the code and program contained within the Notebook. As shown in the Figure above, the Notebook consists of Markdown fields and code chunks. 
+R Notebooks are an example of Literate Programming.<sup>4</sup> All that means is that the R Notebook includes written natural language that is intermixed with chunks of source code and output. This is an important feature that increases the reproducibility of the code and program contained within the Notebook. As shown in the Figure above, the Notebook consists of Markdown fields and code chunks. A Markdown field is where most people write text that does not include code (like the document that are you viewing here). For a more detailed description of this resource, please see the video below.  
+
+<p><a href="https://www.rstudio.com/resources/videos/r-notebook-workflows/?wvideo=9myl7gcv4a"><img src="https://embedwistia-a.akamaihd.net/deliveries/3fce659629b270c21b400f7a932b42dc49fb49f6.jpg?image_play_button_size=2x&amp;image_crop_resized=960x540&amp;image_play_button=1&amp;image_play_button_color=71aadbe0" width="400" height="225" style="width: 400px; height: 225px;"></a></p><p><a href="https://www.rstudio.com/resources/videos/r-notebook-workflows/?wvideo=9myl7gcv4a">R Notebook Workflows – RStudio</a></p>
 
 ##### Executing Code  
 Now that you have an idea where and what to write your R code in you now need to learn how to execute the code that you have written.
@@ -100,7 +102,7 @@ Now that you have an idea where and what to write your R code in you now need to
 ##### Accessing Function Documentation  
 -explain what a function in a library is
 -provide a code chunk that shows how to get help information
--provide a screenshot of what the documentation looks like
+-provide a screenshot of what the documentation looks like (http://www.rdocumentation.org/)
 
 
 ***  
@@ -119,8 +121,8 @@ Introduce swirl and ask that everyone downloads the gist file that will tell the
 ### Review  
 Congratulations! 🎉 You have completed the first day of the R training. From today's training you should have a good understanding of the following:  
   1. Who developed R and what it is and can be used for  
-  2. What RStudio is and why it's a a resource worth learning  
-  3. 
+  2. What RStudio is and why it's a a resource worth using 
+  3. What an R Notebook is, it's different components, and how to create one
 
 ***  
 ### Homework  
