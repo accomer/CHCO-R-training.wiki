@@ -176,7 +176,10 @@ Congratulations! 🎉 You have completed the first day of the R training. From t
 
 ***  
 ### Homework  
-Not mandatory, but any of the swirl lessons listed above that are not finished during the training.
+Not mandatory, it is strongly recommended that the swirl lessons listed above, in addition to those listed below, be completed before Day 2 Training.
+  - [ ] Text Manipulation Functions  
+  - [ ] Regular Expressions  
+  - [ ] Logic  
 
 
 ***  
