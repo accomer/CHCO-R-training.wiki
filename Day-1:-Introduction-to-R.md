@@ -68,7 +68,14 @@ Below, I have included a link to a short video which provides a brief overview o
 <p><a href="https://vimeo.com/97166163"><img src="https://i.ytimg.com/vi/n3uue28FD0w/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLB4Kgd1MjG4_jp1ykstJBumtAZJOQ" width="400" height="225" style="width: 400px; height: 225px;"></a></p><p><a href="https://www.rstudio.com/products/RStudio/">RStudio</a></p>
 
 #### How R Works  
-R is an interpreted language, not a compiled programming language. This means that lines of codes are interpreted without needing to be compiled (e.g. C, Java or GO). R uses a simple scripting syntax which makes it easy to write programs. Before diving right into the coding, there are a few more general topics that are important to discuss: Setting up an R Project, Scripts and Notebooks, Executing Code, Installing and Loading Libraries, and how to get information on what a function does within a library. Each of these topics will be reviewed below.  
+R is an interpreted language, not a compiled programming language. This means that lines of codes are interpreted without needing to be compiled (e.g. C, Java or GO). R uses a simple scripting syntax which makes it easy to write programs. Before diving right into the coding, there are a few more general topics that are important to discuss:  
+  * [Setting up an R Project](#setting-up-an-r-project)  
+  * [Scripts and Notebooks](#scripts-and-notebooks)  
+  * [Executing Code](#executing-code)  
+  * [Installing Packages and Loading Libraries](#installing-packages-and-loading-libraries), and  
+  * [Accessing Function Documentation](#accessing-function-documentation)  
+
+Each of these topics will be reviewed below.  
 
 ##### Setting up an R Project  
 An [R Project](https://support.rstudio.com/hc/en-us/articles/200526207-Using-Projects) is a way to organize and store information related to an analysis. More often than not, a single R Project is associated with a directory that contains all of the scripts, data, and other documents that are needed to complete an analysis. 
@@ -89,33 +96,74 @@ R Notebooks are an example of Literate Programming.<sup>4</sup> All that means i
 <p><a href="https://www.rstudio.com/resources/videos/r-notebook-workflows/?wvideo=9myl7gcv4a"><img src="https://embedwistia-a.akamaihd.net/deliveries/3fce659629b270c21b400f7a932b42dc49fb49f6.jpg?image_play_button_size=2x&amp;image_crop_resized=960x540&amp;image_play_button=1&amp;image_play_button_color=71aadbe0" width="400" height="225" style="width: 400px; height: 225px;"></a></p><p><a href="https://www.rstudio.com/resources/videos/r-notebook-workflows/?wvideo=9myl7gcv4a">R Notebook Workflows – RStudio</a></p>
 
 ##### Executing Code  
-Now that you have an idea where and what to write your R code in you now need to learn how to execute the code that you have written.
-- explain the difference between "=" and "<-" for variable assignment
-- give the IDE and keyboard shortcut ways to run a line of code
+Now that you have an idea where and what to write your R code in you now need to learn how to execute the code that you have written. In R, you have many options for how to run a line of code. Let's walk through the example snippet of code that I have provided below to provide some context into the very basics.  
 
-##### Installing and Loading Libraries  
--explain what a library is and why we need them
-- link t the R library repo
--provide a code chunk that demonstrates how to install and load a library
--screen shot of expected output
+```R
+x <- rnorm(100)
+y <- 2*x + rnorm(100)
+
+```
+
+This snippet is useful because it illustrates the two different types of assignment operators that you can use. The first **"<-"**, is the preferred operator to use in R when you want to assign an evaluated value to a variable. So, in the example above, we can see that we are using **"<-"** as a means to evaluate the expression **rnorm(100)** and assign it to the symbol or variable **"x"**. 
+
+Now, to actually run these lines of codes. If using an R Notebook you have the choice to run a single line, groups of lines, or even a full chunk. To run a single line, you can put your cursor on the line and then use the keyboard shortcut **Ctrl + Return**. To run a single line or a group of lines you can highlight the code you want to run and then use the same shortcut, **Ctrl + Return**. Alternatively, to run an entire chunk of code, you can either highlight and follow the steps described above or you can click on the green arrow in the upper right corner of the chunk. You will have plenty of opportunities to practice writing and running code on your own, but for now it's good to have some initial exposure to some of the more important features of R code.
+
+##### Installing Packages and Loading Libraries  
+One of the most frequent tasks you will perform is the installing packages and loading of libraries. R libraries provide you with tools (in the form of functions) that can help you to complete your work. Packages are built and maintained by the community; currently there are 12,716 packages. To see a list of currently available R packages by publication date, please go [here](https://cran.r-project.org/web/packages/available_packages_by_date.html). To access the functionality of a specific package, you must first install it and then load the library. A package only needs to be installed once, but the library will need to be loaded every time time a new session is started. Example code on how to install an R package and load a R Library is shown below.  
+
+```R
+# install the ggplot2 package
+install.packages("ggplot2")
+
+# load installed library
+library(ggplot2)
+```
+
+Packages can also be installed (and libraries loaded) using a point-and-click method from RStudio directly. To do that, look for the **Packages** tab in the **Help/Plots/Files/Packages** component or window. From here, click the **Install** button, enter the name(s) of the packages you wish to install and press **OK**. Once the package has been installed, scroll through the list of packages in this window and click the checkbox next to the name of the package that you wish to load. Screenshots describing this process are provided below.  
+
+![](https://github.com/accomer/CHCO-R-training/blob/master/images/package_install.png) 
 
 ##### Accessing Function Documentation  
--explain what a function in a library is
--provide a code chunk that shows how to get help information
--provide a screenshot of what the documentation looks like (http://www.rdocumentation.org/)
+Once a package has been installed, you may be curious as to how you can obtain information on library and it's functions. In R, as is the case for most things, there are several ways to do this. The first way is to find it in the list of installed packages in your **Help/Plots/Files/Packages** component. Once here, you will see a description file and links for each function's help page, in alphabetical order. See screenshot below.  
 
+Another method is to use the **Console** and to ask R to provide you with information. This is best suited for situations when you have a question on a specific function. A code snippet and example are provided below.  
+
+```R
+?plot
+```
+When typing this into the console, you will get the following returned to the **Help/Plots/Files/Packages** component.  
+
+![](https://github.com/accomer/CHCO-R-training/blob/master/images/R_doumentation.png) 
+
+Finally, you can also search for packages or functions directly using the [R Documentation](http://www.rdocumentation.org/) website.
 
 ***  
 **BREAK:** Please take a 15 minute break to stretch your legs and use the restroom. When we come back we will be jumping right into coding! 😄 👍 👩‍💻 👨‍💻   
 ***  
   
 ### Practice  
-Introduce swirl and ask that everyone downloads the gist file that will tell them about packrat and help them install swirl dependencies
--have everyone create a project in a directory dedicated to this training
--have them open your gist file and run it in a new R Notebook (or just have them download and open an R Notebook with the pre-made code (MAKE A DECISION ON THIS)
--in gist file put packrat and here you can remind about aliasing and this gist will also include the code that they need to install the library to the right location
--GO through swirl lesson "The R Programming Language" --> then list the order of the lessons that they should complete
+Now that you have been exposed to R and RStudio, it's time to start coding! To make this process more fun, I am going to have you use [swirl](https://swirlstats.com/). swirl is an interactive framework that teaches you how to code in R by coding in R! Before we can get started I need you to do a few things. Please follow the steps that are described below.  
+  1. Please create a new directory (in whatever location you prefer) for this training and call it **"CHCO_R_Training"**  
+  2. Then, open RStudio and create a new Project within this directory  
+  3. Once you have created this Project, please open a new R Notebook file and save it as **"swirl_training"**. Please take a few minutes to customize your R Notebook to you. What I mean is, change the title to whatever you would like and then delete all other text from the document. When you are done with this, please have the Notebook  
+  4. Open a browser and arrange your desktop so that you can see both the browser window and RStudio  
+  5. Access the gist document and paste it into your Notebook two lines under the heading. For an example, see the screenshot below ADD SCREENSHOT. 
+  6. _We will pause briefly here so I can introduce some basic functionality of the Notebook necessary to complete the swirl training_ 
+  7. Please run each of the lines of code in the Gist script  ADD GIST
+  8. Once everything has been run you are ready to start swirl training. We will begin by accessing the **"The R Programming Environment"** lesson. To do that, please enter the lines of code shown below and follow the prompt. 
 
+```R
+# start swirl
+swirl() 
+```   
+After you have selected the **"The R Programming Environment"** lesson, you will see 15 different selections. Today, we will focus on completing the following lessons in this order:  
+  * Workspace and Files  
+  * Basic Building Blocks  
+  * Sequences of Numbers  
+  * Vectors  
+  * Subsetting Vectors  
+  * Matrices and Data Frames 
+  * Missing Values  
 
 ***  
 ### Review  
