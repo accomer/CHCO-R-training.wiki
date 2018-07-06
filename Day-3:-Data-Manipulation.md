@@ -47,8 +47,7 @@ Talk here about SessionInfo() and also talk about Packrat and how to use it. htt
 
 ***  
 #### Database Connections  
-**Resource:** [R-bloggers article](https://www.r-bloggers.com/connecting-r-to-an-oracle-database/) 
-Connecting to an Oracle database using R requires that you have set-up a data source name (or DSN). A DSN is a an alias that provides the necessary information and connection details R needs to connect to a specific data database.  
+ 
 
 ***  
 **BREAK:** Please take a 15 minute break to stretch your legs and use the restroom. When we come back we will be jumping right into coding! 😄 👍 👩‍💻 👨‍💻   
@@ -65,13 +64,22 @@ Today, you will accessing the **"The R Programming Environment"** lesson. To do 
 # start swirl
 swirl() 
 ```   
-After you have selected the **"The R Programming Environment"** lesson, you will see 15 different selections. Today, we will focus on completing the following lessons in this order:  
+Complete the following sub-lessons from the **"R Programming Alt"** lesson:    
   - [ ] Looking at Data  
-  - [ ] Reading Tabular Data  
-  - [ ] Data Manipulation  
-  - [ ] Text Manipulation Functions  
-  - [ ] Regular Expressions  
-  - [ ] Logic  
+
+Complete the following sub-lessons from the **"Data Analysis"** lesson:
+  - [ ] Central Tendency  
+  - [ ] Dispersion 
+  - [ ] Data Visualization  
+
+Complete the following sub-lessons from the **"Exploratory Analysis"** lesson:
+  - [ ] Principles of Analytic Graphs
+  - [ ] GGPlot2 Part1  
+  - [ ] GGPlot2 Part2     
+  - [ ] Graphics Devices in R  
+  - [ ] Base Plotting System  
+  - [ ] Plotting Systems
+  - [ ] Exploratory Graphs  
 
 Please note that after you finish each sub-lesson you will be asked "Would you like to receive credit for completing this course on Coursera.org?". Please select "No" as you are not signed up for Coursera credit. If you are interested in obtaining this credit at a later date, more information can be found [here](https://www.coursera.org/courses?languages=en&query=r+programming&userQuery=r+programming). 
 
@@ -84,7 +92,7 @@ Congratulations! 🎉 You have completed the second day of the R training. From 
 
 ***  
 ### Homework  
-Not mandatory, but any of the swirl lessons listed above that are not finished during the training.
+It is strongly recommended that the swirl lessons listed above be completed before starting Day 4 of training.
 
 ***  
 #### References  
