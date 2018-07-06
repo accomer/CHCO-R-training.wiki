@@ -7,7 +7,7 @@ Today's training will build on what was learned during Day 1 and will include in
 **9:15-10:30am:** [Introduction to Data Wrangling](#introduction)  
 **10:30-10:45am:** Break  
 **10:45am-11:45am:** [Hands-on Coding Session](#practice)  
-**11:45am-12:00pm:** [Review, Homework (optional), and Closing](#review)  
+**11:45am-12:00pm:** [Review, Homework, and Closing](#review)  
 
 ***  
 ## Training Material  
