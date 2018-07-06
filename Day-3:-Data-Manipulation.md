@@ -93,7 +93,3 @@ Congratulations! 🎉 You have completed the second day of the R training. From 
 ***  
 ### Homework  
 It is strongly recommended that the swirl lessons listed above be completed before starting Day 4 of training.
-
-***  
-#### References  
-    
