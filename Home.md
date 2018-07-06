@@ -19,9 +19,9 @@ To learn more about how to use R! More specifically, after attending this traini
 
 **Day 1: [Introduction to R](https://github.com/accomer/CHCO-R-training/wiki/Day-1%3A-Introduction-to-R)**
 
-**Day 2: [Data Wrangling](https://github.com/accomer/CHCO-R-training/wiki/Day-2%3A-Data-Wrangling)** 
+**Day 2: [Importing and Exporting Data](https://github.com/accomer/CHCO-R-training/wiki/Day-2%3A-Data-Wrangling)** 
 
-**Day 3: [Data Manipulation and Exploratory Analysis](https://github.com/accomer/CHCO-R-training/wiki/Day-3%3A-Data-Manipulation)** 
+**Day 3: [Data Wrangling and Manipulation](https://github.com/accomer/CHCO-R-training/wiki/Day-3%3A-Data-Manipulation)** 
 
 **Day 4: [Advanced Applications and Statistical Inference](https://github.com/accomer/CHCO-R-training/wiki/Day-4%3A-Advanced-Applications)**  
 
