@@ -93,7 +93,7 @@ Before diving back into swirl, I'd like everyone to focus on establishing a conn
 
 Yesterday, you were asked to complete seven sub-lessons from the **"The R Programming Environment"** lesson. If you were unable to finish that material, please do that before beginning the material for today's training.  
 
-Today, you will accessing the **"The R Programming Environment"** lesson. To do that, please enter the lines of code shown below and follow the prompt. 
+Today, you will accessing the **"R Programming Alt"** and **Getting and Cleaning Data** lessons. To do that, please enter the lines of code shown below and follow the prompt.  
 
 ```R
 # start swirl
