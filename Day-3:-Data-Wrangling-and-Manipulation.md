@@ -12,7 +12,7 @@ teach vapply/tapply, lapply and sapply
 
 ## Schedule  
 **9:00-9:15am:** [Brief Review](#brief-review)  
-**9:15-10:30am:** [Introduction to Data Manipulation](#introduction)  
+**9:15-10:30am:** [Introduction to Data Wrangling and Manipulation](#introduction)  
 **10:30-10:45am:** Break  
 **10:45am-11:45am:** [Hands-on Coding Session](#practice)  
 **11:45am-12:00pm:** [Review, Homework, and Closing](#review)  
