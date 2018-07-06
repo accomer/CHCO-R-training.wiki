@@ -3,7 +3,7 @@
 Today's training will focus on how to import and export data using RStudio. We will also spend time learning how to set-up a database connection and query the database directly from R.   
 
 ## Schedule   
-**9:00-10:45am:** [Introduction to Data Wrangling](#introduction)  
+**9:00-10:45am:** [Introduction to Importing and Exporting Data](#introduction)  
 **10:30-10:45am:** Break  
 **10:45am-11:45am:** [Hands-on Coding Session](#practice)  
 **11:45am-12:00pm:** [Review, Homework, and Closing](#review)  
