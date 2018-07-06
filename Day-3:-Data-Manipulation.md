@@ -1,6 +1,6 @@
 ## CHCO R Training - DAY 3
 ***  
-Today's training will build on what was learned during Day 1 and will include information on how to read and write data using RStudio. The training is designed to provide a mix of instructor-led teaching and hands-on coding. This training provides the third day of material for a four day training. 
+Today's training will build on what was learned during Days 1-2 and will include information on how to manipulate and analyze data using RStudio. The training is designed to provide a mix of instructor-led teaching and hands-on coding. This training provides the third day of material for a four day training. 
 
 teach vapply/tapply, lapply and sapply
 -functions
