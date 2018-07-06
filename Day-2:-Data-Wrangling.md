@@ -65,6 +65,7 @@ From yesterday's swirl sessions you should have learned the following (copied fr
 
 ***  
 #### Reading and Writing Data  
+In data science and similar fields, one of the most important tasks we perform is reading and writing data. 
 
 ***  
 #### Database Connections  
@@ -99,10 +100,16 @@ Today, you will accessing the **"R Programming Alt"** and **Getting and Cleaning
 # start swirl
 swirl() 
 ```   
-After you have selected the **"The R Programming Environment"** lesson, you will see 15 different selections. Today, we will focus on completing the following lessons in this order:  
+Complete the following sub-lessons from the **"R Programming Alt"** lesson:  
   - [ ] Looking at Data  
   - [ ] Reading Tabular Data  
   - [ ] Data Manipulation  
+
+Complete the following sub-lessons from the **"Getting and Cleaning Data"** lesson:  
+  - [ ] Manipulating Data with dplyr  
+  - [ ] Grouping and Chaining with dplyr  
+  - [ ] Tidying Data with tidyr  
+  - [ ] Dates and Times with lubridate  
 
 Please note that after you finish each sub-lesson you will be asked "Would you like to receive credit for completing this course on Coursera.org?". Please select "No" as you are not signed up for Coursera credit. If you are interested in obtaining this credit at a later date, more information can be found [here](https://www.coursera.org/courses?languages=en&query=r+programming&userQuery=r+programming). 
 
