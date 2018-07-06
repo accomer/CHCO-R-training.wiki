@@ -176,7 +176,7 @@ Congratulations! 🎉 You have completed the first day of the R training. From t
 
 ***  
 ### Homework  
-Not mandatory, it is strongly recommended that the swirl lessons listed above be completed before Day 2 Training.
+It is strongly recommended that the swirl lessons listed above be completed before starting Day 2 of training.
 
 ***  
 #### References  
