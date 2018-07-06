@@ -1,9 +1,9 @@
 ## CHCO R Training - DAY 1
 ***  
-Today's training will provide an overview of R and RStudio and requires no prior knowledge of R. The training is designed to provide a mix of instructor-led teaching and hands-on coding. This training provides the first day of material for a four day training.    
+Today's training will provide an overview of R and RStudio. No prior knowledge of R is required. To make the training more fun for participants, it has been designed to as a mix of instructor-led lecture and hands-on coding.
 
 ## Schedule  
-**9:00-9:15am:** Introductions + Training Overview  
+**9:00-9:15am:** Training Overview  
 **9:15-9:30am:** [Environment Set-Up](#installing-r-and-rstudio), [Resource Review](https://github.com/accomer/CHCO-R-training/wiki/Resources), and [Getting Help](https://github.com/accomer/CHCO-R-training/wiki/Help)  
 **9:30-10:30am:** [Introduction to R Lecture](#introduction)  
 **10:30-10:45am:** Break  
@@ -12,7 +12,7 @@ Today's training will provide an overview of R and RStudio and requires no prior
 
 ***  
 ## Installing R and RStudio  
-Developers at Statistical tools for high-throughput data analysis have put together a really informative guide to installing R and RStudio on Windows, Mac OSX, and Linux. If anyone is stuck or has not yet installed R or RStudio, please go [here](http://www.sthda.com/english/wiki/installing-r-and-rstudio-easy-r-programming). 
+Developers at Statistical Tools for High-Throughput Data Analysis have put together a really informative guide for installing R and RStudio on Windows, Mac OSX, and Linux. If anyone is stuck or has not yet installed R or RStudio, please go [here](http://www.sthda.com/english/wiki/installing-r-and-rstudio-easy-r-programming). 
 
 ## Training Material  
   * [Introduction](#introduction)  
@@ -45,7 +45,7 @@ Similarly, a recent poll by Stack Overflow staff found that of all of the langua
 Given this popularity, I hope that you are excited that you will be learning more about it. The first part of this training will focus on familiarizing you with the language and how to interact with it via RStudio. It will also provide you with some low-level details on how code is processed, something that is important to know when you plan to use R to analyze big data.  
 
 #### The R Environment  
-While we don't need an Integrative Development Environment (IDE), like RStudio, to use R there are a lot of reasons why we might want to use one. Below, I have shown a screenshot of RStudio and have listed some important features.  
+While we don't need an Integrative Development Environment (IDE), like RStudio, to use R there are a lot of reasons why we should use one. Below, I have shown a screenshot of RStudio and have listed some important features.  
   
 ![Figure 3](https://github.com/accomer/CHCO-R-training/blob/master/images/RStudio_1.png)
 
@@ -124,6 +124,8 @@ Packages can also be installed (and libraries loaded) using a point-and-click me
 
 ![](https://github.com/accomer/CHCO-R-training/blob/master/images/package_install.png) 
 
+It is possible to install and load multiple packages at once. For more information, please see this [GitHub Gist](https://gist.github.com/callahantiff/ed3f249d7f4179670f82a174bd810abd).
+
 ##### Accessing Function Documentation  
 Once a package has been installed, you may be curious as to how you can obtain information on library and it's functions. In R, as is the case for most things, there are several ways to do this. The first way is to find it in the list of installed packages in your **Help/Plots/Files/Packages** component. Once here, you will see a description file and links for each function's help page, in alphabetical order. See screenshot below.  
 
@@ -148,9 +150,8 @@ Now that you have been exposed to R and RStudio, it's time to start coding! To m
   2. Then, open RStudio and create a new Project within this directory.  
   3. Once you have created this Project, please open a new R Notebook file and save it as **"swirl_training"**. Please take a few minutes to customize your R Notebook to you. What I mean is, change the title to whatever you would like and then delete all other text from the document.  
   4. Open a browser and arrange your desktop so that you can see both the browser window and RStudio.  
-  5. Access the code via this [GithubGist](https://gist.github.com/callahantiff/570ec1d8bba1468f2bc98f3d9992c995) and paste it into your Notebook two lines under the heading. 
-  6. _We will pause briefly here so I can introduce some basic functionality of the Notebook necessary to complete the swirl training_. 
-  7. Once everything has been run you are ready to start swirl training. We will begin by accessing the **"R Programming Alt"** lesson. To do that, please enter the lines of code shown below and follow the prompt. 
+  5. Access the code via this [Github Gist](https://gist.github.com/callahantiff/570ec1d8bba1468f2bc98f3d9992c995) and paste it into your Notebook two lines under the heading. 
+  6. Once everything has been run you are ready to start swirl training. We will begin by accessing the **"R Programming Alt"** lesson. To do that, please enter the lines of code shown below and follow the prompt. 
 
 ```R
 # start swirl
