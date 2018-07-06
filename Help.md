@@ -1,5 +1,5 @@
 ### Need help for a have a question?
-This site is meant to provide training attendees with a way to get assistance with the training material during and after training hours. There are two primary ways that you can access/receive help:  
+This site is meant to provide participants with a way to get assistance with the training material during and after training hours. There are two primary ways that you can access/receive help:  
 
 #### Use Online Resources  
 One of the best reasons to use R is that a giant community of like-minded individuals are using R. Any issues that come up or any questions you have are likely to have already been discussed/answered online. Below you will find a list of some websites where you can get help.
