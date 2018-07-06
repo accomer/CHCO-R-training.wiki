@@ -2,6 +2,10 @@
 ***  
 Today's training will build on what was learned during Day 1 and will include information on how to read and write data using RStudio. The training is designed to provide a mix of instructor-led teaching and hands-on coding. This training provides the third day of material for a four day training. 
 
+teach vapply/tapply, lapply and sapply
+-functions
+-simulating data
+
 -introduce reproducibility
 -focus on writing queries and what to do with the data
 -include visualization  
