@@ -1,10 +1,9 @@
 ## CHCO R Training - DAY 2
 ***  
-Today's training will build on what was learned during Day 1 and will include information on how to read and write data using RStudio. The training is designed to provide a mix of instructor-led teaching and hands-on coding. This training provides the second day of material for a four day training.   
+Today's training will focus on how to import and export data using RStudio. We will also spend time learning how to set-up a database connection and query the database directly from R.   
 
-## Schedule  
-**9:00-9:15am:** [Brief Review](#brief-review)  
-**9:15-10:30am:** [Introduction to Data Wrangling](#introduction)  
+## Schedule   
+**9:00-10:45am:** [Introduction to Data Wrangling](#introduction)  
 **10:30-10:45am:** Break  
 **10:45am-11:45am:** [Hands-on Coding Session](#practice)  
 **11:45am-12:00pm:** [Review, Homework, and Closing](#review)  
@@ -65,7 +64,13 @@ From yesterday's swirl sessions you should have learned the following (copied fr
 
 ***  
 #### Reading and Writing Data  
-In data science and similar fields, one of the most important tasks we perform is reading and writing data. 
+In data science and similar fields, one of the most common tasks we perform is reading in data. In R, there are many ways that one can do this. Today, we will focus on how to read and write the following:  
+  * **Flat Files:** text (.txt) and comma- or tab-delimited files  
+  * **Excel Files:** .xls and .xlsx files  
+  * **R Data File Formats:** .RDS and .RDATA  
+  * **Other:** SAS and SPSS data files  
+
+
 
 ***  
 #### Database Connections  
