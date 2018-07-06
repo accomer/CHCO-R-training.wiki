@@ -1,8 +1,13 @@
 ## CHCO R Training - DAY 1
 ***  
-Today's training will provide an overview of R and RStudio. No prior knowledge of R is required. To make the training more fun for participants, it has been designed to as a mix of instructor-led lecture and hands-on coding.
+Today's training will provide an overview of R and RStudio. No prior knowledge of R is required. To make the training more fun for participants, it has been designed to as a mix of instructor-led lecture and hands-on coding.  
 
-## Schedule  
+### Installing R and RStudio  
+Developers at Statistical Tools for High-Throughput Data Analysis have put together a really informative guide for installing R and RStudio on Windows, Mac OSX, and Linux. If anyone is stuck or has not yet installed R or RStudio, please go [here](http://www.sthda.com/english/wiki/installing-r-and-rstudio-easy-r-programming). 
+
+***  
+
+### Schedule  
 **9:00-9:15am:** Training Overview  
 **9:15-9:30am:** [Environment Set-Up](#installing-r-and-rstudio), [Resource Review](https://github.com/accomer/CHCO-R-training/wiki/Resources), and [Getting Help](https://github.com/accomer/CHCO-R-training/wiki/Help)  
 **9:30-10:30am:** [Introduction to R Lecture](#introduction)  
@@ -11,23 +16,19 @@ Today's training will provide an overview of R and RStudio. No prior knowledge o
 **11:45am-12:00pm:** [Review, Homework, and Closing](#review)  
 
 ***  
-## Installing R and RStudio  
-Developers at Statistical Tools for High-Throughput Data Analysis have put together a really informative guide for installing R and RStudio on Windows, Mac OSX, and Linux. If anyone is stuck or has not yet installed R or RStudio, please go [here](http://www.sthda.com/english/wiki/installing-r-and-rstudio-easy-r-programming). 
 
-## Training Material  
+## Table of Contents  
   * [Introduction](#introduction)  
   * [Practice](#practice)  
   * [Review](#review)  
   * [Homework](#homework)  
   
 ## Introduction  
-
-### Table of Contents:  
   * [Brief History](#brief-history)
   * [The R Environment](#the-r-environment)  
   * [How R Works](#how-r-works)  
 
-#### Brief History  
+### Brief History  
 "R is an integrated suite of software facilities for data manipulation, simulation, calculation
 and graphical display. It handles and analyzes data very effectively and it contains a suite of
 operators for calculations on arrays and matrices. In addition, it has the graphical capabilities
@@ -44,7 +45,7 @@ Similarly, a recent poll by Stack Overflow staff found that of all of the langua
 
 Given this popularity, I hope that you are excited that you will be learning more about it. The first part of this training will focus on familiarizing you with the language and how to interact with it via RStudio. It will also provide you with some low-level details on how code is processed, something that is important to know when you plan to use R to analyze big data.  
 
-#### The R Environment  
+### The R Environment  
 While we don't need an Integrative Development Environment (IDE), like RStudio, to use R there are a lot of reasons why we should use one. Below, I have shown a screenshot of RStudio and have listed some important features.  
   
 ![Figure 3](https://github.com/accomer/CHCO-R-training/blob/master/images/RStudio_1.png)
@@ -68,7 +69,7 @@ Below, I have included a link to a short video which provides a brief overview o
 
 <p><a href="https://vimeo.com/97166163"><img src="https://i.ytimg.com/vi/n3uue28FD0w/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLB4Kgd1MjG4_jp1ykstJBumtAZJOQ" width="400" height="225" style="width: 400px; height: 225px;"></a></p><p><a href="https://www.rstudio.com/products/RStudio/">RStudio</a></p>
 
-#### How R Works  
+### How R Works  
 R is an interpreted language, not a compiled programming language. This means that lines of codes are interpreted without needing to be compiled (e.g. C, Java or GO). R uses a simple scripting syntax which makes it easy to write programs. Before diving right into the coding, there are a few more general topics that are important to discuss:  
   * [Setting up an R Project](#setting-up-an-r-project)  
   * [Scripts and Notebooks](#scripts-and-notebooks)  
@@ -78,7 +79,7 @@ R is an interpreted language, not a compiled programming language. This means th
 
 Each of these topics will be reviewed below.  
 
-##### Setting up an R Project  
+#### Setting up an R Project  
 An [R Project](https://support.rstudio.com/hc/en-us/articles/200526207-Using-Projects) is a way to organize and store information related to an analysis. More often than not, a single R Project is associated with a directory that contains all of the scripts, data, and other documents that are needed to complete an analysis. 
 
 A new project is created by opening R studio and selecting **File** then **Create Project**, from the file menu. When following these instructions, the window shown below will appear. See [Figure](http://www.rstudio.com/images/docs/projects_new.png) below.  
@@ -87,7 +88,7 @@ A new project is created by opening R studio and selecting **File** then **Creat
 
 From this window the user can either create a new project in a _New Directory_ or create a new project in an _Existing Directory_. Also shown, there is an option for _Version Control_, this is important and will be discussed further on [Day 3](https://github.com/accomer/CHCO-R-training/wiki/Day-3%3A-Data-Manipulation). Once a new project is created a window, with the four components discussed under the [The R Environment](#the-r-environment) section will appear. Although there is no rule about how to best organize an analysis, I prefer to create a single project for each analysis as this provides me with a clean and easy way to keep all of the information organized. We will discuss this idea more in depth during [Day 2](https://github.com/accomer/CHCO-R-training/wiki/Day-3%3A-Data-Wrangling) of training.
 
-##### Scripts and Notebooks  
+#### Scripts and Notebooks  
 Once we have created a project we then need to create scripts. In RStudio, you have a few options for how to do this. If creating an R Package or if wanting to source multiple scripts to a main file, I would recommending using an R script. If you are creating a single standalone script (e.g. a primary script or main file or just a single script), I would recommend using an [R Notebook](https://bookdown.org/yihui/rmarkdown/notebook.html) (which is an R Markdown file with chunks that can be independently executed). It is also possible to use an R Markdown file, but our purposes we will focus exclusively on using Notebooks. As shown in the [Figure](https://d33wubrfki0l68.cloudfront.net/6c8488fd88918d3c1ccac03cb22b66c4cb011809/a9f2f/lesson-images/code-1-options.png) below, an R Notebook looks an awful lot like a [Jupyter Notebook](http://jupyter.org/).  
 
 ![Figure 5](https://d33wubrfki0l68.cloudfront.net/6c8488fd88918d3c1ccac03cb22b66c4cb011809/a9f2f/lesson-images/code-1-options.png)  
@@ -96,7 +97,7 @@ R Notebooks are an example of Literate Programming.<sup>4</sup> All that means i
 
 <p><a href="https://www.rstudio.com/resources/videos/r-notebook-workflows/?wvideo=9myl7gcv4a"><img src="https://embedwistia-a.akamaihd.net/deliveries/3fce659629b270c21b400f7a932b42dc49fb49f6.jpg?image_play_button_size=2x&amp;image_crop_resized=960x540&amp;image_play_button=1&amp;image_play_button_color=71aadbe0" width="400" height="225" style="width: 400px; height: 225px;"></a></p><p><a href="https://www.rstudio.com/resources/videos/r-notebook-workflows/?wvideo=9myl7gcv4a">R Notebook Workflows – RStudio</a></p>
 
-##### Executing Code  
+#### Executing Code  
 Now that you have an idea where and what to write your R code in you now need to learn how to execute the code that you have written. In R, you have many options for how to run a line of code. Let's walk through the example snippet of code that I have provided below to provide some context into the very basics.  
 
 ```R
@@ -109,7 +110,7 @@ This snippet is useful because it illustrates the two different types of assignm
 
 Now, to actually run these lines of codes. If using an R Notebook you have the choice to run a single line, groups of lines, or even a full chunk. To run a single line, you can put your cursor on the line and then use the keyboard shortcut **Ctrl + Return**. To run a single line or a group of lines you can highlight the code you want to run and then use the same shortcut, **Ctrl + Return**. Alternatively, to run an entire chunk of code, you can either highlight and follow the steps described above or you can click on the green arrow in the upper right corner of the chunk. You will have plenty of opportunities to practice writing and running code on your own, but for now it's good to have some initial exposure to some of the more important features of R code.
 
-##### Installing Packages and Loading Libraries  
+#### Installing Packages and Loading Libraries  
 One of the most frequent tasks you will perform is the installing packages and loading of libraries. R libraries provide you with tools (in the form of functions) that can help you to complete your work. Packages are built and maintained by the community; currently there are 12,716 packages. To see a list of currently available R packages by publication date, please go [here](https://cran.r-project.org/web/packages/available_packages_by_date.html). To access the functionality of a specific package, you must first install it and then load the library. A package only needs to be installed once, but the library will need to be loaded every time time a new session is started. Example code on how to install an R package and load a R Library is shown below.  
 
 ```R
@@ -126,7 +127,7 @@ Packages can also be installed (and libraries loaded) using a point-and-click me
 
 It is possible to install and load multiple packages at once. For more information, please see this [GitHub Gist](https://gist.github.com/callahantiff/ed3f249d7f4179670f82a174bd810abd).
 
-##### Accessing Function Documentation  
+#### Accessing Function Documentation  
 Once a package has been installed, you may be curious as to how you can obtain information on library and it's functions. In R, as is the case for most things, there are several ways to do this. The first way is to find it in the list of installed packages in your **Help/Plots/Files/Packages** component. Once here, you will see a description file and links for each function's help page, in alphabetical order. See screenshot below.  
 
 Another method is to use the **Console** and to ask R to provide you with information. This is best suited for situations when you have a question on a specific function. A code snippet and example are provided below.  
@@ -144,7 +145,7 @@ Finally, you can also search for packages or functions directly using the [R Doc
 **BREAK:** Please take a 15 minute break to stretch your legs and use the restroom. When we come back we will be jumping right into coding! 😄 👍 👩‍💻 👨‍💻   
 ***  
   
-### Practice  
+## Practice  
 Now that you have been exposed to R and RStudio, it's time to start coding! To make this process more fun, I am going to have you use [swirl](https://swirlstats.com/). swirl is an interactive framework that teaches you how to code in R by coding in R! Before we can get started I need you to do a few things. Please follow the steps that are described below.  
   1. Please create a new directory (in whatever location you prefer) for this training and call it **"CHCO_R_Training"**.  
   2. Then, open RStudio and create a new Project within this directory.  
@@ -169,7 +170,7 @@ After you have selected the **"R Programming Alt"** lesson, you will see 15 diff
 Please note that after you finish each sub-lesson you will be asked "Would you like to receive credit for completing this course on Coursera.org?". Please select "No" as you are not signed up for Coursera credit. If you are interested in obtaining this credit at a later date, more information can be found [here](https://www.coursera.org/courses?languages=en&query=r+programming&userQuery=r+programming). 
 
 ***  
-### Review  
+## Review  
 Congratulations! 🎉 You have completed the first day of the R training. From today's training you should have a good understanding of the following:  
   1. Who developed R and what it is and can be used for  
   2. What RStudio is and why it's a a resource worth using 
