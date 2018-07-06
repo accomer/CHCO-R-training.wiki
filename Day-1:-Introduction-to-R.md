@@ -150,13 +150,13 @@ Now that you have been exposed to R and RStudio, it's time to start coding! To m
   4. Open a browser and arrange your desktop so that you can see both the browser window and RStudio.  
   5. Access the code via this [GithubGist](https://gist.github.com/callahantiff/570ec1d8bba1468f2bc98f3d9992c995) and paste it into your Notebook two lines under the heading. 
   6. _We will pause briefly here so I can introduce some basic functionality of the Notebook necessary to complete the swirl training_. 
-  7. Once everything has been run you are ready to start swirl training. We will begin by accessing the **"The R Programming Environment"** lesson. To do that, please enter the lines of code shown below and follow the prompt. 
+  7. Once everything has been run you are ready to start swirl training. We will begin by accessing the **"R Programming Alt"** lesson. To do that, please enter the lines of code shown below and follow the prompt. 
 
 ```R
 # start swirl
 swirl() 
 ```   
-After you have selected the **"The R Programming Environment"** lesson, you will see 15 different selections. Today, we will focus on completing the following lessons in this order:  
+After you have selected the **"R Programming Alt"** lesson, you will see 15 different selections. Today, we will focus on completing the following lessons in this order:  
   - [ ] Workspace and Files  
   - [ ] Basic Building Blocks  
   - [ ] Sequences of Numbers  
@@ -176,11 +176,7 @@ Congratulations! 🎉 You have completed the first day of the R training. From t
 
 ***  
 ### Homework  
-Not mandatory, it is strongly recommended that the swirl lessons listed above, in addition to those listed below, be completed before Day 2 Training.
-  - [ ] Text Manipulation Functions  
-  - [ ] Regular Expressions  
-  - [ ] Logic  
-
+Not mandatory, it is strongly recommended that the swirl lessons listed above be completed before Day 2 Training.
 
 ***  
 #### References  
