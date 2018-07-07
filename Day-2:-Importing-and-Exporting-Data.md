@@ -1,31 +1,30 @@
-## CHCO R Training - DAY 2
+# CHCO R Training - DAY 2
 ***  
 Today's training will focus on how to import and export data using RStudio. We will also spend time learning how to set-up a database connection and query the database directly from R.   
-
-## Schedule   
+***  
+ 
+### Schedule   
 **9:00-10:45am:** [Introduction to Importing and Exporting Data](#introduction)  
 **10:30-10:45am:** Break  
 **10:45am-11:45am:** [Hands-on Coding Session](#practice)  
 **11:45am-12:00pm:** [Review, Homework, and Closing](#review)  
 
 ***  
-## Training Material  
+## Table of Contents  
   * [Introduction](#introduction)  
   * [Practice](#practice)  
   * [Review](#review)  
   * [Homework](#homework)  
   
 ## Introduction  
-
-### Table of Contents:  
   * [Brief Review](#brief-review)  
   * [Reading & Writing Data](#reading-and-writing-data)  
   * [Database Connections](#database-connections)  
 
 ***  
-#### Brief Review  
+### Brief Review  
 From yesterday's swirl sessions you should have learned the following (copied from the swirl lessons):  
-  * Workspace and Files  
+  * **Workspace and Files**  
     * Type `getwd()` to determine the current working directory  
     * Type `setwd(directory)` to set your working directory   
     * Type `ls()` to view all the objects in your local workspace  
@@ -38,23 +37,23 @@ From yesterday's swirl sessions you should have learned the following (copied fr
     * Type `file.remove(file)` to remove a file  
     * Type `file.copy(file)` to copy a file  
   
-  * Basic Building Blocks  
+  * **Basic Building Blocks**  
     * Type `x <- c(1, 2, 3)` to create a vector of numbers saved to variable x  
     * Common arithmetic operators are `+`, `-`, `/`, `^`, `*`, `sqrt()`, `abs`  
 
-  * Sequence of Numbers  
+  * **Sequence of Numbers**  
     * `1:20`, `seq(1, 20)`, `1:length(1:20)`, `seq(along.with = 1:20)`, or seq(1:20) creates a sequence of numbers from 1-20  
     * `rep(c(0, 1, 2), times = 10)` creates a vector that contains 10 repetitions of the vector (0, 1, 2)  
     * `rep(c(0, 1, 2), each = 10)` creates  a vector of 10 zeros, 10 ones, and 10 twos 
     * `length()` returns the number of items in a list  
 
-  * Vectors and Subsetting Vectors
+  * **Vectors and Subsetting Vectors**
     * `>`, `<=`, `==` for exact equality, `!=` for inequality, `|` for or and `&` for and  
     * `paste()` concatenates vectors 
     * `x[1:10]` returns the first 10 times in x  
     * `is.na()` returns the locations of NAs in a vector  
 
-  * Matrices and Data Frames  
+  * **Matrices and Data Frames**  
     * `dim()` returns the dimensions as in the number of rows and columns in a matrix or data frame  
     * `class()` returns the type of data structure  
     * `matrix()` creates a matrix  
@@ -63,12 +62,33 @@ From yesterday's swirl sessions you should have learned the following (copied fr
     * `colnames()` returns the column names of a matrix or data frame
 
 ***  
-#### Reading and Writing Data  
-In data science and similar fields, one of the most common tasks we perform is reading in data. In R, there are many ways that one can do this. Today, we will focus on how to read and write the following:  
-  * **Flat Files:** text (.txt) and comma- or tab-delimited files  
-  * **Excel Files:** .xls and .xlsx files  
-  * **R Data File Formats:** .RDS and .RDATA  
-  * **Other:** SAS and SPSS data files  
+### Reading and Writing Data  
+In data science and related fields, one of the most common tasks we perform is importing data. In R, there are many ways that one can do this. Today, we will focus on the following:  
+  * **[Flat Files](#flat-files):** text (.txt) and comma- or tab-delimited files  
+  * **[Excel Files](#excel-files):** .xls and .xlsx files  
+  * **[R Data File Formats](#r-data-file-formats):** .rds 
+  * **[JSON Files](#json-files)** 
+  * **[XML Files](#xml-files)**  
+  * **[SAS and SPSS Files](#sas-and-spss-files)**   
+  * **[Other](#other-file-types):** HTML tables and other data on the web  
+
+The code shown below is part of an R Notebook file. Please access the code [here]() and follow along. 
+
+#### Flat Files  
+
+#### Excel Files  
+
+#### R Data File Formats  
+
+#### JSON Files  
+
+#### XML Files  
+
+#### SAS and SPSS Files  
+  
+#### Other Files Types  
+
+ 
 
 
 
