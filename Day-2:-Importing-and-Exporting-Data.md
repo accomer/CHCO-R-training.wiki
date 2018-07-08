@@ -606,9 +606,9 @@ Please note that after you finish each sub-lesson you will be asked "Would you l
 
 ***  
 ### Review  
-Congratulations! 🎉 You have completed the second day of the R training. From today's training you should have a good understanding of the following:  
-  1. How to read different kinds of data into R  
-  2. How to write data created in R to your working space directory 
+Congratulations! 🎉 You have completed the second day of the training. From today's training you should have a good understanding of the following:  
+  1. How to import different kinds of data into R  
+  2. How to export data created in R to your working space directory 
   3. How to set-up a database connection and query it
 
 ***  
