@@ -98,15 +98,15 @@ Prior to beginning the tutorial we need to create some data that we can use to p
 # create a new directory in current working directory to write data to
 dir.create("data")
 
-# download FBI crime data (.xls)
 download.file(url="https://ucr.fbi.gov/crime-in-the-u.s/2013/crime-in-the-u.s.-2013/tables/1tabledatadecoverviewpdf/table_1_crime_in_the_united_states_by_volume_and_rate_per_100000_inhabitants_1994-2013.xls/output.xls",
-              destfile="data/US_crime.xls")
+              destfile="data/US_crime.xls", mode = 'wb')
 
 # download datat camp text file
-download.file(url="https://s3.amazonaws.com/assets.datacamp.com/blog_assets/test.txt",destfile="data/data_camp.txt")
+download.file(url="https://s3.amazonaws.com/assets.datacamp.com/blog_assets/test.txt",destfile="data/data_camp.txt", mode = 'wb')
 
 # download hospital recorded adverse events from California (.csv)
-download.file(url="https://data.chhs.ca.gov/dataset/9638e316-763e-4f69-b827-e9aba51c1f33/resource/d08f328e-0cd9-4df4-92f2-99ae5261b50a/download/ca-oshpd-adveventhospitalizationspsi-county2005-2015q3.csv", destfile="data/ca-oshpd-adveventhospitalizationspsi-county2005-2015q3.csv")
+download.file(url="https://data.chhs.ca.gov/dataset/9638e316-763e-4f69-b827-e9aba51c1f33/resource/d08f328e-0cd9-4df4-92f2-99ae5261b50a/download/ca-oshpd-adveventhospitalizationspsi-county2005-2015q3.csv", destfile="data/ca-oshpd-adveventhospitalizationspsi-county2005-2015q3.csv",
+              mode = 'wb')
 
 # download data from R (.rds) - uncomment "data(AirPassengers)" to download data and re-comment before running Notebook (Ctrl+shift+c)
 # data(AirPassengers)
@@ -114,20 +114,23 @@ saveRDS(AirPassengers, "data/AirPassengers.rds")
 
 # download commute data (.sas7bdat)
 download.file(url="http://www.principlesofeconometrics.com/sas/commute.sas7bdat",
-              destfile="data/commute.sas7bdat")
+              destfile="data/commute.sas7bdat", mode = 'wb')
 
 # download depression data (.SPSS)
-download.file(url="http://spss.allenandunwin.com.s3-website-ap-southeast-2.amazonaws.com/Files/depress.zip", destfile="data/despression.zip")
+download.file(url="http://spss.allenandunwin.com.s3-website-ap-southeast-2.amazonaws.com/Files/depress.zip", destfile="data/despression.zip",
+              mode = 'wb')
 unzip("data/despression.zip",exdir="data")
 file.remove("data/despression.zip")
 
 # download data from data.gov on consumer complaints (.json)
 download.file(url="http://data.consumerfinance.gov/api/views.json",
-              destfile="data/consumer_complaint.json")
+              destfile="data/consumer_complaint.json",
+              mode = 'wb')
 
 # download data from GGobi on olives (.xml)
 download.file(url="http://www.ggobi.org/book/data/olive.xml",
-              destfile="data/olive.xml")
+              destfile="data/olive.xml",
+              mode = 'wb')
 ```
   
 ##### Install Packages  
