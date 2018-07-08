@@ -156,6 +156,7 @@ Now that you have been exposed to R and RStudio, it's time to start coding! To m
 
 ```R
 # start swirl
+library(swirl)
 swirl() 
 ```   
 After you have selected the **"R Programming Alt"** lesson, you will see 15 different selections. Today, we will focus on completing the following lessons in this order:  
