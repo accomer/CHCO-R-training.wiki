@@ -600,13 +600,7 @@ Complete the following sub-lessons from the **"R Programming Alt"** lesson:
   - [ ] Missing Values  
   - [ ] lapply and sapply   
   - [ ] vapply and tapply    
-  - [ ] Functions    
-
-Complete the following sub-lessons from the **"Getting and Cleaning Data"** lesson:  
-  - [ ] Manipulating Data with dplyr  
-  - [ ] Grouping and Chaining with dplyr  
-  - [ ] Tidying Data with tidyr  
-  - [ ] Dates and Times with lubridate  
+  - [ ] Functions      
 
 Please note that after you finish each sub-lesson you will be asked "Would you like to inform someone about your successful completion of this lesson?". Please select "No". 
 
