@@ -37,9 +37,53 @@ Talk here about SessionInfo() and also talk about Packrat and how to use it. htt
 ***  
   
 ### Practice  
- 
- 
+Yesterday, you were asked to complete ten sub-lessons from the **"Data Analysis"** and **"Exploratory Analysis"** lessons. If you were unable to finish that material, please do that before beginning the material for today's training.  
 
+Today, you will accessing the **"Mathematical Biostatistics Boot Camp"**, **"Regression Models"**, and **"Statistical Inference"** lessons. To do that, please enter the lines of code shown below and follow the prompt. 
+
+```R
+# start swirl
+library(swirl)
+swirl() 
+```   
+Complete the following sub-lessons from the **"Mathematical Biostatistics Boot Camp"** lesson:
+  - [ ] Errors Power and Sample Size  
+  - [ ] One Sample t-Test 
+  - [ ] Two Sample t-Test  
+
+Complete the following sub-lessons from the **"Regression Models"** lesson:
+  - [ ] Introduction
+  - [ ] Binary Outcomes    
+  - [ ] Count Outcomes      
+  - [ ] Least Squares Estimation     
+  - [ ] Overfitting anf Underfitting     
+  - [ ] Variance Inflation Factors    
+  - [ ] Residuals     
+  - [ ] Residuals Diagnostics and Variations     
+  - [ ] Residual Variation     
+  - [ ] Introduction to Multivariate Regression     
+  - [ ] MultiVar Examples    
+  - [ ] MultiVar Examples2     
+  - [ ] MultiVar Examples3   
+
+Complete the following sub-lessons from the **"Statistical Inference"** lesson:
+  - [ ] Introduction  
+  - [ ] Probability1    
+  - [ ] Probability2     
+  - [ ] ConditionalProbability   
+  - [ ] Expectations   
+  - [ ] Variance   
+  - [ ] CommonDistros    
+  - [ ] Asymptotics    
+  - [ ] T Confidence Intervals   
+  - [ ] Hypothesis Testing    
+  - [ ] P Values     
+  - [ ] Power    
+  - [ ] Multiple Testing     
+  - [ ] Resampling        
+
+Please note that after you finish each sub-lesson you will be asked "Would you like to inform someone about your successful completion of this lesson?". Please select "No".  
+ 
 ***   
 Congratulations! 🎉 You have completed the R training!
 
