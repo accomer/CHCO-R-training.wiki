@@ -558,9 +558,16 @@ Then, change the drop-down window to **Connect from: R Console** and then click 
 
 ![](https://github.com/accomer/CHCO-R-training/blob/master/images/rstudio_db_conn_2.png)  
 
-  3. Finally, as shown in the Figure below, the connection should have been established (after a brief pause). If everything worked correctly your screen should match the Figure shown below. Each time you wish to connect to the database all you need to do is click on the arrow next to the name of the connection, followed by clicking on the **Connect** drop-down menu and selecting the "R Console" option.
+  3. As shown in the Figure below, the connection should have been established (after a brief pause). If everything worked correctly your screen should match the Figure shown below. Each time you wish to connect to the database all you need to do is click on the arrow next to the name of the connection, followed by clicking on the **Connect** drop-down menu and selecting the "R Console" option.
 
 ![](https://github.com/accomer/CHCO-R-training/blob/master/images/rstudio_db_conn_3.png) 
+
+  4. Finally, let's test our connection by creating a `data.frame` of tables in the Clarity schema. Use the following code to do this:  
+
+```r
+# show all tables in the CLARITY schema
+Tables = as.data.frame(odbc::dbListTables(con, schema = "CLARITY"))
+```
 
 ***  
 **BREAK:** Please take a 15 minute break to stretch your legs and use the restroom. When we come back we will be jumping right into coding! 😄 👍 👩‍💻 👨‍💻   
