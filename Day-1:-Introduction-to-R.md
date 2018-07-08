@@ -161,7 +161,9 @@ swirl()
 ```   
 After you have selected the **"R Programming Alt"** lesson, you will see 15 different selections. Today, we will focus on completing the following lessons in this order:  
   - [ ] Workspace and Files  
-  - [ ] Basic Building Blocks   
+  - [ ] Basic Building Blocks  
+  - [ ] Sequence of Numbers  
+  - [ ] Logic     
 
 Please note that after you finish each sub-lesson you will be asked "Would you like to receive credit for completing this course on Coursera.org?". Please select "No" as you are not signed up for Coursera credit. If you are interested in obtaining this credit at a later date, more information can be found [here](https://www.coursera.org/courses?languages=en&query=r+programming&userQuery=r+programming). 
 
