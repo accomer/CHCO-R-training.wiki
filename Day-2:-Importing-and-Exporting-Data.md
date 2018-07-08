@@ -515,10 +515,14 @@ saveRDS(AirPassengers_rds, "data/AirPassengers_out.rds")
 
 ***  
 ### Database Connections  
-**Resource:** [R-bloggers article](https://www.r-bloggers.com/connecting-r-to-an-oracle-database/) 
+  * [Setting Up A DSN](#setting-up-a-dsn)  
+  * [Establishing a Database Connection](#establishing-a-database-connection)  
+
+#### Setting Up A DSN  
+  **Resource:** [R-bloggers article](https://www.r-bloggers.com/connecting-r-to-an-oracle-database/) 
 Connecting to an Oracle database using R requires that you have set-up a data source name (or DSN). A DSN is a an alias that provides the necessary information and connection details R needs to connect to a specific data database.  
 
-To ensure everything is set-up correctly, please complete the following instructions:   
+To ensure everything is set-up correctly, please complete the following instructions (outside of RStudio):   
   1. Go to _Start_ and search for and open _Data Sources (ODBC)_ (left picture in image). If you have opened the correct application you should see the screen shown in the right picture in the image below:  
 ![](https://github.com/accomer/CHCO-R-training/blob/master/images/DB_conn_step1.png)  
   
@@ -530,6 +534,33 @@ To ensure everything is set-up correctly, please complete the following instruct
 
  3. Once all of the information has been entered you should test the connection. If Your connection was added correctly, you should see the new _CLTST_ DNS you just added under the _User DSN_ list (as shown in Figure below).  
 ![](https://github.com/accomer/CHCO-R-training/blob/master/images/DB_conn_step3.png)  
+
+#### Establishing a Database Connection  
+RStudio has features which make it easy to connect to a database. This section will focus on how to set-up a database connection, within an RStudio Project. While this connection will remain accessible within the project, it will require re-establishment every time a new project is built. To establish the connection we will rely on the `DBI` and `odbc` R packages. Please follow these steps to set-up your connection:  
+
+  1. Navigate to the environment component in RStudio and click on the button to create a new connection. This will open a window and will list all of the possible connections you can make. In this list, you should see the name of the DSN that you created above. In the Figure shown below, my connection is called "CLTST".
+ 
+![](https://github.com/accomer/CHCO-R-training/blob/master/images/rstudio_db_conn_1.png)  
+
+  2. When you select the DSN that you just created a window will open as shown below. Enter the following code into this window.  
+
+```r
+library(DBI)
+library(odbc)
+
+con <- DBI::dbConnect(odbc::odbc(),
+                 dsn="CLTST",
+                 UID = rstudioapi::askForPassword("Database username"),
+                 PWD = rstudioapi::askForPassword("Database password"))
+``` 
+  
+Then, change the drop-down window to **Connect from: R Console** and then click "Test". If everything worked correctly, you will see the pop-up window shown in the image to the right in the Figure below. Finally, click "OK". The window should close and two pop-up windows should appear (asking for your username and then password).  
+
+![](https://github.com/accomer/CHCO-R-training/blob/master/images/rstudio_db_conn_2.png)  
+
+  3. Finally, as shown in the Figure below, the connection should have been established (after a brief pause). If everything worked correctly your screen should match the Figure shown below. Each time you wish to connect to the database all you need to do is click on the arrow next to the name of the connection, followed by clicking on the **Connect** drop-down menu and selecting the "R Console" option.
+
+![](https://github.com/accomer/CHCO-R-training/blob/master/images/rstudio_db_conn_3.png) 
 
 ***  
 **BREAK:** Please take a 15 minute break to stretch your legs and use the restroom. When we come back we will be jumping right into coding! 😄 👍 👩‍💻 👨‍💻   
