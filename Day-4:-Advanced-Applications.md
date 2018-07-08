@@ -20,8 +20,8 @@ From yesterday's swirl sessions you should have learned the following (copied fr
   - [X] **Central Tendency and Dispersion**   
     * According to Wikipedia, "Data are values of qualitative or quantitative variables, belonging to a set of items"  
     * Data analysis should always start with a question of interest or hypothesis  
-    * The goal of inferential statistics is to analyze a sample in order to draw conclusions about the population from which the sample was selected  
-    * The goal of descriptive statistics is to describe a sample     
+    * The goal of **inferential statistics** is to analyze a sample in order to draw conclusions about the population from which the sample was selected  
+    * The goal of **descriptive statistics** is to describe a sample     
     * **Central Tendency** is a measure of the center, the middle, or the most common element of our data. Measures of central tendency include: mean, median, and mode     
       * R includes functions like `mean()`, `median()`, and `mode()` to help us describe our samples       
     *  Measures of **dispersion** describe the spread of the data or to what degree data values are spread around an average value. Measures of dispersion include: range, variance, and standard deviation  
