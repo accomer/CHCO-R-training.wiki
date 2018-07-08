@@ -66,14 +66,14 @@ For a review on any of the data structures that are available in R, please see [
 ***  
 ### Reading and Writing Data  
 In data science and related fields, one of the most common tasks we perform is importing data. In R, there are many ways that one can do this. Today, we will focus on the following:  
-  * **[Flat Files](#flat-files):** text (.txt) and comma- or tab-delimited files  
-  * **[Excel Files](#excel-files):** .xls and .xlsx files   
+  * **[Flat Files](#flat-files):** text (`.txt`) and comma- or tab-delimited files  
+  * **[Excel Files](#excel-files):** `.xls` and `.xlsx` files  
+  * **[SAS and SPSS Files](#sas-and-spss-files)**   
   * **[XML Files](#xml-files)**  
   * **[JSON Files](#json-files)**   
-  * **[SAS and SPSS Files](#sas-and-spss-files)**  
-  * **[R Data File Formats](#r-data-file-formats):** .rds  
+  * **[R Data File Formats](#r-data-file-formats):** `.rds`  
 
-The code shown below is part of an R Notebook file. Please access the code [here]() and follow along.  
+The code shown below is part of an R Notebook file. Please access the code via [GitHub Gist](https://gist.github.com/callahantiff/b2b1e14efcf86ac90c5bdb2414f399ec) and follow along.  
 
 **Tips and Tricks**  
   * Before starting, there are some [helpful hints](https://www.datacamp.com/community/tutorials/r-data-import-tutorial) that you should know. In general, when building a data set we should always avoid creating column names with spaces as this will cause errors when importing the data. Instead of adding spaces, use `_` or `.` (try to avoid using names that contain symbols such as `?`, `$`, `%`, `^`, `&`, `*`, `(`, `)`, `-`, `#`, `?`, `,`, `<`, `>`, `/`, `|`, `\`, `[`, `]`, `{`, and `}`) if you want to have a column name that is more than a single word. Although not mandatory, it is often easier to convert missing values to `NA` prior to importing data.  
@@ -189,7 +189,38 @@ str(ca_hosp_csv)
 
 Although we will not be going through an example, the `readr::read_delim()` function can also be used to import tab- and comma-delimited data. This function can be particularly useful when reading in data that uses a delimiter other than a `,` or `\t`.  
 
-##### Exporting Data . 
+##### Exporting Data  
+To export a flat file, we can use the `read.table()` function. To investigate the parameters this function takes, type `?read.table()` into the console. You should see a bunch of helpful information in the **Viewer Console**. The following arguments can be passed to this function:  
+
+Argument |                     Definition                      |
+--------- | -------------------------------------------------- |
+`x` | the object to be written, preferably a *matrix* or *data frame*. If not, it is attempted to coerce `x` to a data frame. |
+`file` | either a *character string* naming a file or a connection open for writing. `""` indicates output to the console. |
+`append` | *logical*. Only relevant if file is a character string. If `TRUE`, the output is appended to the file. If `FALSE`, any existing file of the name is destroyed. |
+`quote` | a *logical value* (`TRUE` or `FALSE`) or a *numeric vector*. If `TRUE`, any character or factor columns will be surrounded by double quotes. If a *numeric vector*, its elements are taken as the indices of columns to quote. In both cases, row and column names are quoted if they are written. If `FALSE`, nothing is quoted. |
+`sep`	| the field separator string. Values within each row of `x` are separated by this string. |
+`eol` | the *character(s)* to print at the end of each line (row). For example, `eol = "\r\n"` will produce Windows' line endings on a Unix-alike OS, and `eol = "\r"` will produce files as expected by Excel:mac 2004. |
+`na` | the string to use for missing values in the data. |
+`dec` | the *string* to use for decimal points in numeric or complex columns: must be a single character. |
+`row.names` | either a *logical value* indicating whether the row names of `x` are to be written along with `x`, or a *character vector* of row names to be written. |
+`col.names`	| either a *logical value* indicating whether the column names of `x` are to be written along with `x`, or a *character vector* of column names to be written. See the section on ‘CSV files’ for the meaning of `col.names = NA`. |
+`qmethod` | a *character string* specifying how to deal with embedded double quote characters when quoting strings. Must be one of "escape" (default for `write.table`), in which case the quote character is escaped in C style by a backslash, or "double" (default for `write.csv` and `write.csv2`), in which case it is doubled. You can specify just the initial letter. |
+`fileEncoding` | *character string*: if non-empty declares the encoding to be used on a file (not a connection) so the character data can be re-encoded as they are written. See `file`. |  
+
+We will now write the first flat text file we read in to disc using the following code.  
+```r
+# write data from example 1 to disc
+write.table(dc_txt,
+            "data/data_camp_out.txt",
+            quote=FALSE,
+            row.names = FALSE)
+
+# write data from example 2 to disc
+write.csv(ca_hosp_csv,
+          "data/ca-oshpd-adveventhospitalizationspsi-county2005-2015q3_out.csv",
+          quote=FALSE,
+          row.names = FALSE)
+```  
   
 
 
@@ -218,8 +249,42 @@ fbi_crime_xls <- readxl::read_excel("data/US_crime.xls", sheet = 1, col_names = 
 
 # view the structure of the read in data object
 str(fbi_crime_xls)
-``` . 
-##### Exporting Data . 
+```  
+
+##### Exporting Data  
+To export a flat file, we can use the `openxlsx::write.xlsx()` function. To investigate the parameters this function takes, type `?openxlsx::write.xlsx()` into the console. You should see a bunch of helpful information in the **Viewer Console**. The following arguments can be passed to this function:  
+
+Argument |                     Definition                      |
+--------- | -------------------------------------------------- |
+`x` |	object or a list of objects that can be handled by writeData to write to file. |
+`file` |	xlsx file name. | 
+`asTable` |	write using writeDataTable as opposed to `writeData`. | 
+`startCol` | A *vector* specifying the starting column(s) to write df. |
+`startRow` | A *vector* specifying the starting row(s) to write df. |
+`xy` | An alternative to specifying `startCol` and `startRow` individually. A vector of the form `c(startCol, startRow)`. |
+`colNames` | If `TRUE`, column names of `x` are written. |
+`rowNames` | If `TRUE`, row names of `x` are written. |
+`headerStyle` | Custom style to apply to column names. |
+`borders` | Either "surrounding", "columns" or "rows" or `NULL`. If "surrounding", a border is drawn around the data. If "rows", a surrounding border is drawn a border around each row. If "columns", a surrounding border is drawn with a border between each column. If "all" all cell borders are drawn. |
+`borderColour` | Colour of cell border. |
+`borderStyle` | Border line style. |
+`keepNA` | If `TRUE`, `NA` values are converted to #N/A in Excel else `NA` cells will be empty. Defaults to `FALSE`. |
+
+We will now write the Excel file we read in to disc using the following code.  
+```r
+# install and load needed package
+if(!any(grepl("openxlsx", installed.packages()))){
+  install.packages("openxlsx")
+  library(openxlsx)
+} else {
+  library(openxlsx)
+}
+
+# write data from example 3 to disc
+openxlsx::write.xlsx(fbi_crime_xls,
+                     "data/US_crime_out.xls",
+                     rowNames = FALSE)
+```  
 
 
 #### SAS and SPSS Files  
@@ -238,6 +303,7 @@ Argument |                     Definition                      |
 `path` | Path to file where the data will be written. |
 
 Using the function described above, we will read in commuting data. Notice that when using `str()` to view the data you get the same information as was provided when reading in flat files and Excel files. In addition to that information, you also get labels for each of the variables.
+
 ```r
 # example 4: read in a SAS file of commuting data
 comm_sas <- haven::read_sas("data/commute.sas7bdat")
@@ -246,7 +312,23 @@ comm_sas <- haven::read_sas("data/commute.sas7bdat")
 str(comm_sas)
 ```  
 
-##### Exporting Data . 
+##### Exporting Data  
+To export a SAS file, we can use the `haven::write_sas()` function. To investigate the parameters this function takes, type `?haven::write_sas()` into the console. You should see a bunch of helpful information in the **Viewer Console**. The following arguments can be passed to this function:  
+
+Argument |                     Definition                      |
+--------- | -------------------------------------------------- |
+`data_file`, `catalog_file` | Path to data and catalog files. The files are processed with `readr::datasource()`. |
+`encoding`, `catalog_encoding` | 	The character encoding used for the `data_file` and `catalog_encoding` respectively. A value of `NULL` uses the encoding specified in the file; use this argument to override it if it is incorrect. |
+`cols_only`	| A *character vector* giving an experimental way to read in only specified columns. |
+`data` | *Data frame* to write. |
+`path` | Path to file where the data will be written. | 
+
+We will now write the SAS file we read in to disc using the following code.  
+```{r}
+# write data from example 4 to disc
+haven::write_sas(comm_sas, "data/commute_out.sas7bdat")
+```  
+
 
 **SPSS Data Files**  
 ##### Importing Data    
@@ -271,7 +353,24 @@ depress_sav <- haven::read_sav("data/depress.sav")
 str(depress_sav)
 ```  
 
-##### Exporting Data . 
+##### Exporting Data  
+To export a SPSS file, we can use the `haven::write_sav()` function. To investigate the parameters this function takes, type `?haven::write_sav()` into the console. You should see a bunch of helpful information in the **Viewer Console**. The following arguments can be passed to this function:  
+
+Argument |                     Definition                      |
+--------- | -------------------------------------------------- |
+`file` | Either a path to a file, a connection, or literal data (either a single string or a raw vector). Files ending in `.gz`, `.bz2`, `.xz`, or `.zip` will be automatically uncompressed. Files starting with `http://`, `https://`, `ftp://`, or `ftps://` will be automatically downloaded. Remote `gz` files can also be automatically downloaded and decompressed. Literal data is most useful for examples and tests. It must contain at least one new line to be recognised as data (instead of a path). |
+`encoding` | The *character encoding* used for the file. The default, `NULL`, use the encoding specified in the file, but sometimes this value is incorrect and it is useful to be able to override it. |
+`user_na` |	If `TRUE` variables with user defined missing will be read into `labelled_spss()` objects. If `FALSE`, the default, user-defined missings will be converted to `NA`. |
+`data` | *Data frame* to write. |
+`path` | Path to a file where the data will be written. |
+`compress` | If `TRUE`, will compress the file, resulting in a `.zsav` file. | 
+
+We will now write the SAS file we read in to disc using the following code.  
+```r
+# write data from example 4 to disc
+haven::write_sav(depress_sav, "data/depress_out.sav")
+```  
+
 
 #### XML Files  
 ##### Importing Data    
@@ -315,8 +414,23 @@ olive_xml_dat$area_name <- trimws(xml2::xml_attr(recs, "label"))
 str(olive_xml_dat)
 ``` 
  
-##### Exporting Data .   
-  
+##### Exporting Data    
+To export a XML file, we can use the `xml2::write_xml` function. To investigate the parameters this function takes, type `?xml2::write_xml` into the console. You should see a bunch of helpful information in the **Viewer Console**. The following arguments can be passed to this function:  
+
+Argument |                     Definition                      |
+--------- | -------------------------------------------------- |
+`x` | A document or node to write to disk. It's not possible to save nodesets containing more than one node. |
+`file` | Path to file or connection to write to. |
+
+We will now write the XML file we read in to disc using the following code. 
+ 
+```r
+# write data from example 6 to disc
+xml2::write_xml(olive_xml, "data/olive_out.xml")
+```
+   
+
+
 #### JSON Files  
 ##### Importing Data   
 When importing JSON files we can use the [`jsonlite`](https://github.com/jeroen/jsonlite#jsonlite) package. The parameters that can be passed when reading in data using `jsonlite::fromJSON()` include:  
@@ -353,8 +467,18 @@ cc_json <- jsonlite::fromJSON("data/consumer_complaint.json", simplifyDataFrame 
 str(cc_json)
 ``` 
  
-##### Exporting Data . 
+##### Exporting Data  
+To export a JSON file, we can use the `jsonlite::toJSON()` function. To investigate the parameters this function takes, type `?jsonlite::toJSON()` into the console. You should see a bunch of helpful information in the **Viewer Console**. The arguments listed for importing JSON data can also be passed to this function.   
+
+We will now write the JSON file we read in to disc using the following code.
   
+```r
+# write data from example 7 to disc
+write(jsonlite::toJSON(cc_json), "data/consumer_complaint_out.json")
+```
+  
+
+
 #### R Data File Formats  
 ##### Importing Data  
 Sometimes we may want to import data from a `.rds` file. These files are R objects. The parameters that can be passed when reading in data using `read_RDS()` include:  
@@ -378,7 +502,16 @@ AirPassengers_rds <- readRDS("data/AirPassengers.rds")
 str(AirPassengers_rds)
 ```  
 
-##### Exporting Data . 
+##### Exporting Data  
+To export data to an RData set, we can use the `writeRDS()` function. To investigate the parameters this function takes, type `?writeRDS()` into the console. You should see a bunch of helpful information in the **Viewer Console**. The arguments listed for `readRDS()` can also be passed to this function.  
+
+We will now write the air passengers data file we read in to disc using the following code.
+  
+```r
+# write data from example 8 to disc
+saveRDS(AirPassengers_rds, "data/AirPassengers_out.rds")
+```
+  
 
 ***  
 ### Database Connections  
