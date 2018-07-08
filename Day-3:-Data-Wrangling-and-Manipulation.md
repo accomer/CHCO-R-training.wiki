@@ -27,13 +27,50 @@ teach vapply/tapply, lapply and sapply
 ## Introduction  
 
 ### Table of Contents:  
-  * [Brief Review](#brief-review) . 
+  * [Brief Review](#brief-review)  
   * [Reproducible Research](#reproducible-research) 
-  * [Reading & Writing Data](#reading-and-writing-data)  
-  * [Database Connections](#database-connections)  
+  * [Querying a Database](#querying-a-database)  
+  * [Manipulating Query Results](#manipulating-query-results)  
 
 ***  
-#### Brief Review  
+#### Brief Review . 
+From yesterday's swirl sessions you should have learned the following (copied from the swirl lessons):  
+  * **Workspace and Files**  
+    * Type `getwd()` to determine the current working directory  
+    * Type `setwd(directory)` to set your working directory   
+    * Type `ls()` to view all the objects in your local workspace  
+    * Type `list.files()` to all the files in your working directory  
+    * Type `?list.files` to see the help page  
+    * Type `dir.create(directory)` to create a directory in the current working directory  
+    * Use `file.exists(file)` to check that a file exists  
+    * Access information about a file by using `file.info(file)`  
+    * Change the name of the file using `file.rename(file)`  
+    * Type `file.remove(file)` to remove a file  
+    * Type `file.copy(file)` to copy a file  
+  
+  * **Basic Building Blocks**  
+    * Type `x <- c(1, 2, 3)` to create a vector of numbers saved to variable x  
+    * Common arithmetic operators are `+`, `-`, `/`, `^`, `*`, `sqrt()`, `abs`  
+
+  * **Sequence of Numbers**  
+    * `1:20`, `seq(1, 20)`, `1:length(1:20)`, `seq(along.with = 1:20)`, or seq(1:20) creates a sequence of numbers from 1-20  
+    * `rep(c(0, 1, 2), times = 10)` creates a vector that contains 10 repetitions of the vector (0, 1, 2)  
+    * `rep(c(0, 1, 2), each = 10)` creates  a vector of 10 zeros, 10 ones, and 10 twos 
+    * `length()` returns the number of items in a list  
+
+  * **Vectors and Subsetting Vectors**
+    * `>`, `<=`, `==` for exact equality, `!=` for inequality, `|` for or and `&` for and  
+    * `paste()` concatenates vectors 
+    * `x[1:10]` returns the first 10 times in x  
+    * `is.na()` returns the locations of NAs in a vector  
+
+  * **Matrices and Data Frames**  
+    * `dim()` returns the dimensions as in the number of rows and columns in a matrix or data frame  
+    * `class()` returns the type of data structure  
+    * `matrix()` creates a matrix  
+    * `data.frame()` creates a data frame  
+    * `cbind()` combines columns and `rbind()` combines rows  
+    * `colnames()` returns the column names of a matrix or data frame  
 
 ***  
 #### Reproducible Research  
@@ -43,10 +80,10 @@ Talk here about SessionInfo() and also talk about Packrat and how to use it. htt
 -integrating GIT  
 
 ***  
-#### Reading and Writing Data  
+#### Querying a Database  
 
 ***  
-#### Database Connections  
+#### Manipulating Query Results  
  
 
 ***  
