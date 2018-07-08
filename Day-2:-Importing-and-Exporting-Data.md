@@ -133,7 +133,9 @@ if(!any(grepl("tidyverse", installed.packages()))){
 }
 ```  
 
+
 #### Flat Files  
+##### Importing Data  
 When reading in flat files like tab- or comma-delimited file (`.txt` or `.csv`) files, we can use several different functions, as written on the [`readr`](https://readr.tidyverse.org/) website:  
   * `read_csv()`: comma separated (CSV) files  
   * `read_tsv()`: tab separated files  
@@ -187,8 +189,12 @@ str(ca_hosp_csv)
 
 Although we will not be going through an example, the `readr::read_delim()` function can also be used to import tab- and comma-delimited data. This function can be particularly useful when reading in data that uses a delimiter other than a `,` or `\t`.  
 
+##### Exporting Data . 
+  
+
 
 #### Excel Files  
+##### Importing Data  
 When importing Excel files that are not comma-delimited (i.e. .xlsx or .xls), we can use the [`readxl`](https://readxl.tidyverse.org/) package. The parameters that can be passed when reading in data using `readxl::read_excel()` include:  
 
 Argument |                     Definition                      |
@@ -212,11 +218,15 @@ fbi_crime_xls <- readxl::read_excel("data/US_crime.xls", sheet = 1, col_names = 
 
 # view the structure of the read in data object
 str(fbi_crime_xls)
-```
+``` . 
+##### Exporting Data . 
+
+
 #### SAS and SPSS Files  
 When importing a SAS or SPSS file, we can use the [`haven`](https://haven.tidyverse.org/) package.    
 
 **SAS Data Files**  
+###### Importing Data  
 The parameters that can be passed when reading in data using `haven::read_sas()` include:  
 
 Argument |                     Definition                      |
@@ -234,9 +244,12 @@ comm_sas <- haven::read_sas("data/commute.sas7bdat")
 
 # view the structure of the read in data object
 str(comm_sas)
-```
+```  
+
+##### Exporting Data . 
 
 **SPSS Data Files**  
+##### Importing Data    
 The parameters that can be passed when reading in data using `haven::read_spss()` include:  
 
 Argument |                     Definition                      |
@@ -256,9 +269,12 @@ depress_sav <- haven::read_sav("data/depress.sav")
 
 # view the structure of the read in data object
 str(depress_sav)
-```
+```  
+
+##### Exporting Data . 
 
 #### XML Files  
+##### Importing Data    
 When importing XML files we can use the [`xml2`](https://github.com/r-lib/xml2) package. The parameters that can be passed when reading in data using `xml2::read_xml()` include:  
 
 Argument |                     Definition                      |
@@ -297,9 +313,12 @@ olive_xml_dat$area_name <- trimws(xml2::xml_attr(recs, "label"))
 
 # view the structure of the read in data object
 str(olive_xml_dat)
-```  
+``` 
+ 
+##### Exporting Data .   
   
-#### JSON Files 
+#### JSON Files  
+##### Importing Data   
 When importing JSON files we can use the [`jsonlite`](https://github.com/jeroen/jsonlite#jsonlite) package. The parameters that can be passed when reading in data using `jsonlite::fromJSON()` include:  
 
 Argument |                     Definition                      |
@@ -332,9 +351,12 @@ cc_json <- jsonlite::fromJSON("data/consumer_complaint.json", simplifyDataFrame 
 
 # view the structure of the read in data object
 str(cc_json)
-```
+``` 
+ 
+##### Exporting Data . 
   
-#### R Data File Formats
+#### R Data File Formats  
+##### Importing Data  
 Sometimes we may want to import data from a `.rds` file. These files are R objects. The parameters that can be passed when reading in data using `read_RDS()` include:  
 
 Argument |                     Definition                      |
@@ -355,6 +377,8 @@ AirPassengers_rds <- readRDS("data/AirPassengers.rds")
 # view the structure of the read in data object
 str(AirPassengers_rds)
 ```  
+
+##### Exporting Data . 
 
 ***  
 ### Database Connections  
