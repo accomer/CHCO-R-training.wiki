@@ -1,15 +1,8 @@
 ## CHCO R Training - DAY 3
 ***  
-Today's training will build on what was learned during Days 1-2 and will include information on how to manipulate and analyze data using RStudio. The training is designed to provide a mix of instructor-led teaching and hands-on coding. This training provides the third day of material for a four day training. 
-
-teach vapply/tapply, lapply and sapply
--functions
--simulating data
-
--introduce reproducibility
--focus on writing queries and what to do with the data
--include visualization  
-
+Today's training will focus on how to wrangle and manipulate data using RStudio. We will also spend time learning about how to use RStudio to ensure we conducting research that is reproducible.   
+***  
+ 
 ## Schedule  
 **9:00-9:15am:** [Brief Review](#brief-review)  
 **9:15-10:30am:** [Introduction to Data Wrangling and Manipulation](#introduction)  
@@ -33,7 +26,7 @@ teach vapply/tapply, lapply and sapply
   * [Manipulating Query Results](#manipulating-query-results)  
 
 ***  
-#### Brief Review . 
+#### Brief Review  
 From yesterday's swirl sessions you should have learned the following (copied from the swirl lessons):  
   - [X] **Looking at Data**  
     * Type `ls()` to list the variables in your workspace  
@@ -48,22 +41,19 @@ From yesterday's swirl sessions you should have learned the following (copied fr
     * Type `table(df$col1)` to get the counts of each level of the categorical variable `col1`  
     * Type `str(object)` to get a detailed summary of the structure of the object . 
 
-  - [X] **Missing Values**  
+  - [X] **Missing Values** . 
+    * `is.na(my_data)` and `complete.cases(mydata)` returns a logical vector` to indicate the location of missing data  
+    * `na.omit()` returns the object without missing values  
 
-  - [X] **lapply and sapply**  
+  - [X] **apply Functions**  
+    * `apply()` takes an array or matrix as input and applies a function to the rows, columns, or both  
+    * `lapply()` takes a list as input, applies a function to each element of the list, then returns a list of the same length as the original one  
+    * `sapply()` takes a list as input, applies a function to each element of the list, then returns a vector of the same length as the original one 
+    * `vapply()` is similar to `sapply()`, but it requires you to specify what type of data  
+    * `mapply()` or multivariate apply function, is able to apply a function to multiple lists or vector arguments    
+    * `rapply()` or recursive apply  function, applies a function to each element of a list recursively  
+    * `tapply()` takes a list, grouping vector, and function as inputs applies the function to each level of the group and returns the aggregated solution 
   
-  - [X] **vapply and tapply**  
-
-  - [X] **Functions**  
-  
-
-***  
-#### Reproducible Research  
-Talk here about SessionInfo() and also talk about Packrat and how to use it. https://rstudio.github.io/packrat/walkthrough.html 
-- using gist: https://gist.github.com/
--using R dput()
--integrating GIT  
-
 ***  
 #### Querying a Database  
 
@@ -75,16 +65,21 @@ Talk here about SessionInfo() and also talk about Packrat and how to use it. htt
   - [ ] Tidying Data with tidyr  
   - [ ] Dates and Times with lubridate
 
-***  
+***
+#### Reproducible Research  
+Talk here about SessionInfo() and also talk about Packrat and how to use it. https://rstudio.github.io/packrat/walkthrough.html 
+- using gist: https://gist.github.com/
+-using R dput()
+-integrating GIT  
+
+*** 
 **BREAK:** Please take a 15 minute break to stretch your legs and use the restroom. When we come back we will be jumping right into coding! 😄 👍 👩‍💻 👨‍💻   
 ***  
   
 ### Practice  
-Before diving back into swirl, I'd like everyone to focus on establishing a connection to the **Clarity Test Database (CLTST)**, as described in the [Database Connections](#database-connections) section above. 
+Yesterday, you were asked to complete five sub-lessons from the **"The R Programming Environment Alt"** lesson. If you were unable to finish that material, please do that before beginning the material for today's training.  
 
-Yesterday, you were asked to complete seven sub-lessons from the **"The R Programming Environment"** lesson. If you were unable to finish that material, please do that before beginning the material for today's training.  
-
-Today, you will accessing the **"The R Programming Environment"** lesson. To do that, please enter the lines of code shown below and follow the prompt. 
+Today, you will accessing the **"Data Analysis"** and **"Exploratory Analysis"** lessons. To do that, please enter the lines of code shown below and follow the prompt. 
 
 ```R
 # start swirl
@@ -109,10 +104,10 @@ Please note that after you finish each sub-lesson you will be asked "Would you l
 
 ***  
 ### Review  
-Congratulations! 🎉 You have completed the second day of the R training. From today's training you should have a good understanding of the following:  
-  1. How to read different kinds of data into R  
-  2. How to write data created in R to your working space directory 
-  3. How to set-up a database connection and query it
+Congratulations! 🎉 You have completed the third day of training. From today's training you should have a good understanding of the following:  
+  1. How to query an Oracle database using an established connection from RStudio    
+  2. How to manipulate data using [`tidyverse`](https://www.tidyverse.org/) functions   
+  3. How to use RStudio to conduct reproducible research  
 
 ***  
 ### Homework  
