@@ -14,22 +14,23 @@ Today's training will focus on reviewing the material learned during the prior d
   * [Practice](#practice)  
   * [Review](#review)  
   
-## Introduction  
-
-### Table of Contents:  
-  * [Brief Review](#brief-review)   
-
-***  
+## Introduction   
 #### Brief Review  
 From yesterday's swirl sessions you should have learned the following (copied from the swirl lessons):  
-  - [X] **Central Tendency**  
-    * Type `ls()` to list the variables in your workspace   
-
-  - [X] **Dispersion**  
-    * `is.na(my_data)` and `complete.cases(mydata)` returns a logical vector` to indicate the location of missing data  
+  - [X] **Central Tendency and Dispersion**   
+    * According to Wikipedia, "Data are values of qualitative or quantitative variables, belonging to a set of items"  
+    * Data analysis should always start with a question of interest or hypothesis  
+    * The goal of inferential statistics is to analyze a sample in order to draw conclusions about the population from which the sample was selected  
+    * The goal of descriptive statistics is to describe a sample     
+    * **Central Tendency** is a measure of the center, the middle, or the most common element of our data. Measures of central tendency include: mean, median, and mode     
+      * R includes functions like `mean()`, `median()`, and `mode()` to help us describe our samples       
+    *  Measures of **dispersion** describe the spread of the data or to what degree data values are spread around an average value. Measures of dispersion include: range, variance, and standard deviation  
+        * R includes functions like `range()`, `var()`, and `sd()` to help us describe our samples    
 
   - [X] **Data Visualization**  
-    * `apply()` takes an array or matrix as input and applies a function to the rows, columns, or both   
+    * Visualizing data is a technique that can be used to describe a sample of data. There are many different ways to visualize data:    
+<img src="https://github.com/accomer/CHCO-R-training/blob/master/images/r_plot_types.png" width="5000" height="225">  
+    * In R, the best way to visualize data is to use the [`ggplot2`](https://ggplot2.tidyverse.org/) package. This package is part of the `tidyverse` and provides a wide range of functions for plotting.           
   
 *** 
 ### Practice  
@@ -80,5 +81,7 @@ Complete the following sub-lessons from the **"Statistical Inference"** lesson:
 
 Please note that after you finish each sub-lesson you will be asked "Would you like to inform someone about your successful completion of this lesson?". Please select "No".  
  
-***   
-Congratulations! 🎉 You have completed the R training!
+***  
+### Review     
+Congratulations! 🎉 You have completed the R training!  
+*** 
