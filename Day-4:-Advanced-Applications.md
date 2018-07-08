@@ -1,41 +1,37 @@
 ## CHCO R Training - DAY 4
 ***  
-Today's training will build on what was learned during Day 1 and will include information on how to read and write data using RStudio. The training is designed to provide a mix of instructor-led teaching and hands-on coding. This training provides the third day of material for a four day training. 
-
--introduce reproducibility
--focus on writing queries and what to do with the data 
-
+Today's training will focus on reviewing the material learned during the prior days of training. For those who feel comfortable with this material, additional materials and `swirl` lessons have been provided to you further develop your data science skills.     
+***  
+ 
 ## Schedule  
 **9:00-9:15am:** [Brief Review](#brief-review)  
-**9:15-10:30am:** [Introduction to Advanced Applications](#introduction)  
-**10:30-10:45am:** Break  
-**10:45am-12:00pm:** [Hands-on Coding Session](#practice)  
+**9:30am-11:45am:** [Hands-on Coding Session](#practice)  
+**11:45am-12:00pm:** [Closing](#review)  
 
 ***  
 ## Training Material  
   * [Introduction](#introduction)  
-  * [Practice](#practice)   
+  * [Practice](#practice)  
+  * [Review](#review)  
   
 ## Introduction  
 
 ### Table of Contents:  
-  * [Brief Review](#brief-review)  
-  * [Reproducible Research](#reproducible-research)
+  * [Brief Review](#brief-review)   
 
 ***  
 #### Brief Review  
+From yesterday's swirl sessions you should have learned the following (copied from the swirl lessons):  
+  - [X] **Central Tendency**  
+    * Type `ls()` to list the variables in your workspace   
 
-***  
-#### Reproducible Research  
-Talk here about SessionInfo() and also talk about Packrat and how to use it. https://rstudio.github.io/packrat/walkthrough.html 
-- using gist: https://gist.github.com/
--using R dput()
--integrating GIT  
+  - [X] **Dispersion**  
+    * `is.na(my_data)` and `complete.cases(mydata)` returns a logical vector` to indicate the location of missing data  
 
-***  
-**BREAK:** Please take a 15 minute break to stretch your legs and use the restroom. When we come back we will be jumping right into coding! 😄 👍 👩‍💻 👨‍💻   
-***  
+  - [X] **Data Visualization**  
+    * `apply()` takes an array or matrix as input and applies a function to the rows, columns, or both   
   
+*** 
 ### Practice  
 Yesterday, you were asked to complete ten sub-lessons from the **"Data Analysis"** and **"Exploratory Analysis"** lessons. If you were unable to finish that material, please do that before beginning the material for today's training.  
 
@@ -86,7 +82,3 @@ Please note that after you finish each sub-lesson you will be asked "Would you l
  
 ***   
 Congratulations! 🎉 You have completed the R training!
-
-***  
-#### References  
-    
