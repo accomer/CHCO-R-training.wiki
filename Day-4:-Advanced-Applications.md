@@ -29,7 +29,7 @@ From yesterday's swirl sessions you should have learned the following (copied fr
 
   - [X] **Data Visualization**  
     * Visualizing data is a technique that can be used to describe a sample of data. There are many different ways to visualize data:    
-<img src="https://github.com/accomer/CHCO-R-training/blob/master/images/r_plot_types.png" width="5000" height="225">  
+<img src="https://github.com/accomer/CHCO-R-training/blob/master/images/r_plot_types.png" width="5000" height="200">  
     * In R, the best way to visualize data is to use the [`ggplot2`](https://ggplot2.tidyverse.org/) package. This package is part of the `tidyverse` and provides a wide range of functions for plotting.           
   
 *** 
