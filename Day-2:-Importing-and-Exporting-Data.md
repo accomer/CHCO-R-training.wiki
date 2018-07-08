@@ -258,8 +258,8 @@ depress_sav <- haven::read_sav("data/depress.sav")
 str(depress_sav)
 ```
 
-#### JSON Files  
-When importing JSON files we can use the [`xml2`](https://github.com/r-lib/xml2) package. The parameters that can be passed when reading in data using `xml2::read_xml()` include:  
+#### XML Files  
+When importing XML files we can use the [`xml2`](https://github.com/r-lib/xml2) package. The parameters that can be passed when reading in data using `xml2::read_xml()` include:  
 
 Argument |                     Definition                      |
 -------- | --------------------------------------------------- |
