@@ -67,11 +67,11 @@ For a review on any of the data structures that are available in R, please see [
 ### Reading and Writing Data  
 In data science and related fields, one of the most common tasks we perform is importing data. In R, there are many ways that one can do this. Today, we will focus on the following:  
   * **[Flat Files](#flat-files):** text (.txt) and comma- or tab-delimited files  
-  * **[Excel Files](#excel-files):** .xls and .xlsx files  
-  * **[R Data File Formats](#r-data-file-formats):** .rds 
-  * **[JSON Files](#json-files)** 
+  * **[Excel Files](#excel-files):** .xls and .xlsx files   
   * **[XML Files](#xml-files)**  
-  * **[SAS and SPSS Files](#sas-and-spss-files)**   
+  * **[JSON Files](#json-files)**   
+  * **[SAS and SPSS Files](#sas-and-spss-files)**  
+  * **[R Data File Formats](#r-data-file-formats):** .rds  
 
 The code shown below is part of an R Notebook file. Please access the code [here]() and follow along.  
 
