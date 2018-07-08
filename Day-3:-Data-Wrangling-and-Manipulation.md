@@ -56,6 +56,7 @@ From yesterday's swirl sessions you should have learned the following (copied fr
   
 ***  
 #### Querying a Database  
+Today we will build off of what we learned yesterday  
 
 ***  
 #### Manipulating Query Results  
