@@ -57,7 +57,7 @@ From yesterday's swirl sessions you should have learned the following (copied fr
     * `charc_vect <- c(my_char, "your_name_here")` creates a vector of characters  
     * `paste(my_char, collapse = " ")` is used to collapse the words in the vector so they almost form a sentence  
 
-  - [X] **Vectors and Subsetting Vectors** 
+  - [X] **Subsetting Vectors** 
     * `paste()` concatenates vectors 
     * `x[1:10]` returns the first 10 times in x  
     * `is.na()` returns the locations of NAs in a vector  
