@@ -72,16 +72,18 @@ In data science and related fields, one of the most common tasks we perform is i
   * **[JSON Files](#json-files)** 
   * **[XML Files](#xml-files)**  
   * **[SAS and SPSS Files](#sas-and-spss-files)**   
-  * **[Other](#other-file-types):** HTML tables and other data on the web  
 
 The code shown below is part of an R Notebook file. Please access the code [here]() and follow along.  
 
-Before starting, there are some [tips and tricks](https://www.datacamp.com/community/tutorials/r-data-import-tutorial) that you should know. In general, when building a data set we should always avoid creating column names with spaces as this will cause errors when importing the data. Instead of adding spaces, use `_` or `.` (Try to avoid using names that contain symbols such as `?`, `$`, `%`, `^`, `&`, `*`, `(`, `)`, `-`, `#`, `?`, `,`, `<`, `>`, `/`, `|`, `\`, `[`, `]`, `{`, and `}`) if you want to have a column name that is more than a single word. Although not mandatory, it is often easier to convert missing values to `NA` prior to importing data.  
+**Tips and Tricks**  
+  * Before starting, there are some [helpful hints](https://www.datacamp.com/community/tutorials/r-data-import-tutorial) that you should know. In general, when building a data set we should always avoid creating column names with spaces as this will cause errors when importing the data. Instead of adding spaces, use `_` or `.` (try to avoid using names that contain symbols such as `?`, `$`, `%`, `^`, `&`, `*`, `(`, `)`, `-`, `#`, `?`, `,`, `<`, `>`, `/`, `|`, `\`, `[`, `]`, `{`, and `}`) if you want to have a column name that is more than a single word. Although not mandatory, it is often easier to convert missing values to `NA` prior to importing data.  
+  * You can check what kind of object something is by using the `class()` function. To get additional information on an object use the `str()` function. The `head()` function can be used to view the first 5 rows of a  `vector`, `matrix`, `table`, `data.frame` or `function`. Finally, the `class()` function is used to return the column names of a data frame. I have provided examples using these functions below.  
+  * When working in RStudio you may want to remove objects (i.e. files or variables) from your working directory. To do this, you can pass the object to the `rm()` function.  
 
-When working in RStudio you may want to remove objects (i.e. files or variables) from your working directory. To do this, you can pass the object to the `rm()` function.
-
-**Set-up Environment and Create Data**  
+#### Set-up Environment  
+##### Create Data  
 Prior to beginning the tutorial we need to create some data that we can use to practice importing. To do this, we will download data directly from a bunch of free sources on the web. 
+
 ```r
 # create a new directory in current working directory to write data to
 dir.create("data")
@@ -94,112 +96,268 @@ download.file(url="https://ucr.fbi.gov/crime-in-the-u.s/2013/crime-in-the-u.s.-2
 download.file(url="https://s3.amazonaws.com/assets.datacamp.com/blog_assets/test.txt",destfile="data/data_camp.txt")
 
 # download hospital recorded adverse events from California (.csv)
-download.file(url="https://data.chhs.ca.gov/dataset/9638e316-763e-4f69-b827-e9aba51c1f33/resource/d08f328e-0cd9-4df4-92f2-99ae5261b50a/download/ca-oshpd-adveventhospitalizationspsi-county2005-2015q3.csv
-", destfile="data/ca-oshpd-adveventhospitalizationspsi-county2005-2015q3.csv")
+download.file(url="https://data.chhs.ca.gov/dataset/9638e316-763e-4f69-b827-e9aba51c1f33/resource/d08f328e-0cd9-4df4-92f2-99ae5261b50a/download/ca-oshpd-adveventhospitalizationspsi-county2005-2015q3.csv", destfile="data/ca-oshpd-adveventhospitalizationspsi-county2005-2015q3.csv")
 
-# download sleep data from R (.rds) - uncomment lines 27 and 29 to download data and re-comment before running Notebook (Ctrl+shift+c)
-# data(sleep)
-saveRDS(sleep, "data/sleep.rds")
-# rm(sleep)
+# download data from R (.rds) - uncomment "data(AirPassengers)" to download data and re-comment before running Notebook (Ctrl+shift+c)
+# data(AirPassengers)
+saveRDS(AirPassengers, "data/AirPassengers.rds")
 
 # download commute data (.sas7bdat)
 download.file(url="http://www.principlesofeconometrics.com/sas/commute.sas7bdat",
               destfile="data/commute.sas7bdat")
 
 # download depression data (.SPSS)
-download.file(url="http://spss.allenandunwin.com.s3-website-ap-southeast-2.amazonaws.com/Files/depress.zip",
-              destfile="data/despression.zip")
+download.file(url="http://spss.allenandunwin.com.s3-website-ap-southeast-2.amazonaws.com/Files/depress.zip", destfile="data/despression.zip")
 unzip("data/despression.zip",exdir="data")
+file.remove("data/despression.zip")
 
-# download data (.json)
+# download data from data.gov on consumer complaints (.json)
+download.file(url="http://data.consumerfinance.gov/api/views.json",
+              destfile="data/consumer_complaint.json")
 
-# download data (.xml)
+# download data from GGobi on olives (.xml)
+download.file(url="http://www.ggobi.org/book/data/olive.xml",
+              destfile="data/olive.xml")
+```
+  
+##### Install Packages  
+Lucky for us, most of the libraries that we need for reading in data are available as part of the  [`tidyverse`](https://www.tidyverse.org/). The `tidyverse` are a set of R packages that have been specifically designed for data science. Please see this [website](https://www.tidyverse.org/packages/) for a list of packages that are available. 
 
-``` 
+```r
+# check if you already installed the package
+if(!any(grepl("tidyverse", installed.packages()))){
+  install.packages("tidyverse")
+  library(tidyverse)
+} else {
+  library(tidyverse)
+}
+```  
 
-#### Flat Files   
-When reading in tab- or comma-delimied file (`.txt` or `.csv` file) we can use some of the built-in R functions. Specifically, we can use `read.table()` or `read.csv`. Below, I have provided two examples. The first example demonstrates how to read in a text or tab-delimited file that we downloaded from [DataCamp](https://www.datacamp.com/community/tutorials/r-data-import-tutorial). The second example demonstrates how to read in a comma-delimited filed we downloaded from the state of California on [adverse event hospitalizations](https://data.chhs.ca.gov/dataset/9638e316-763e-4f69-b827-e9aba51c1f33/resource/d08f328e-0cd9-4df4-92f2-99ae5261b50a/download/ca-oshpd-adveventhospitalizationspsi-county2005-2015q3.csv).  
+#### Flat Files  
+When reading in flat files like tab- or comma-delimited file (`.txt` or `.csv`) files, we can use several different functions, as written on the [`readr`](https://readr.tidyverse.org/) website:  
+  * `read_csv()`: comma separated (CSV) files  
+  * `read_tsv()`: tab separated files  
+  * `read_delim()`: general delimited files  
+  * `read_fwf()`: fixed width files  
+  * `read_table()`: tabular files where columns are separated by white-space  
+  * `read_log()`: web log files  
+  
+For each of these functions, the imported data will be returned as a [`tibble`](https://cran.r-project.org/web/packages/tibble/vignettes/tibble.html), which is essentially the same thing as an R `data.frame`.  
 
-Prior to using the `read.table()` function, you might want to investigate the parameters that it takes. To do this, type `?read.table` into the console. You should see a bunch of helpful information in the **Viewer Console**. For both `read.table()` and `read.csv()`, the following arguments can be passed:  
+Prior to using the `readr::read_table()` function, you might want to investigate the parameters that it takes. To do this, type `?readr::read_table()` into the console. You should see a bunch of helpful information in the **Viewer Console**. The following arguments can be passed to this function:  
 
 Argument |                     Definition                      |
 --------- | -------------------------------------------------- |
-`file` | the name of the file which the data are to be read from. Each row of the table appears as one line of the file. If it does not contain an absolute path, the file name is relative to the current working directory, `getwd()`. Tilde-expansion is performed where supported. This can be a compressed file (see `file`). Alternatively, file can be a readable text-mode connection (which will be opened for reading if necessary, and if so closed (and hence destroyed) at the end of the function call). (If `stdin()` is used, the prompts for lines may be somewhat confusing. Terminate input with a blank line or an EOF signal, `Ctrl-D` on Unix and `Ctrl-Z` on Windows. Any pushback on `stdin()` will be cleared before return.) `file` can also be a complete URL. (For the supported URL schemes, see the ‘URLs’ section of the help for url.) |
-`header` | a *logical* value indicating whether the file contains the names of the variables as its first line. If missing, the value is determined from the file format: header is set to `TRUE` if and only if the first row contains one fewer field than the number of columns. |
-`sep`	| the field separator character. Values on each line of the file are separated by this character. If `sep = ""` (the default for `read.table`) the separator is ‘white space’, that is one or more spaces, tabs, newlines or carriage returns. |
-`quote`	| the set of quoting characters. To disable quoting altogether, use quote = "". See `scan` for the behaviour on quotes embedded in quotes. Quoting is only considered for columns read as character, which is all of them unless `colClasses` is specified. |
-`dec`	| the *character* used in the file for decimal points.| 
-`numerals`	| *string* indicating how to convert numbers whose conversion to double precision would lose accuracy, see type.convert. Can be abbreviated. (Applies also to complex-number inputs.) |
-`row.names`	| a *vector* of row names. This can be a vector giving the actual row names, or a single number giving the column of the table which contains the row names, or character string giving the name of the table column containing the row names. If there is a header and the first row contains one fewer field than the number of columns, the first column in the input is used for the row names. Otherwise if `row.names` is missing, the rows are numbered. Using `row.names = NULL` forces row numbering. Missing or `NULL` row.names generate row names that are considered to be ‘automatic’ (and not preserved by `as.matrix`). |
-`col.names`	| a *vector* of optional names for the variables. The default is to use "V" followed by the column number. |
-`as.is`	| the default behavior of `read.table` is to convert character variables (which are not converted to logical, numeric or complex) to factors. The variable `as.is` controls the conversion of columns not otherwise specified by `colClasses`. Its value is either a vector of logicals (values are recycled if necessary), or a vector of numeric or character indices which specify which columns should not be converted to factors. Note: to suppress all conversions including those of numeric columns, set `colClasses = "character"`. Note that `as.is` is specified per column (not per variable) and so includes the column of row names (if any) and any columns to be skipped. |
-`na.strings` | a *character vector* of strings which are to be interpreted as `NA` values. Blank fields are also considered to be missing values in logical, integer, numeric and complex fields. Note that the test happens after white space is stripped from the input, so na.strings values may need their own white space stripped in advance. |
-`colClasses`	| *character*: A vector of classes to be assumed for the columns. If unnamed, recycled as necessary. If named, names are matched with unspecified values being taken to be `NA`. Possible values are `NA` (the default, when type.convert is used), "NULL" (when the column is skipped), one of the atomic vector classes (logical, integer, numeric, complex, character, raw), or "factor", "Date" or "POSIXct". Otherwise there needs to be an as method (from package methods) for conversion from "character" to the specified formal `class.Note` that `colClasses` is specified per column (not per variable) and so includes the column of row names (if any). |
-`nrows`	| *integer*: the maximum number of rows to read in. Negative and other invalid values are ignored. |
-`skip`	| *integer*: the number of lines of the data file to skip before beginning to read data. |
-`check.names`	| *logical*: If `TRUE` then the names of the variables in the data frame are checked to ensure that they are syntactically valid variable names. If necessary they are adjusted (by `make.names`) so that they are, and also to ensure that there are no duplicates. |
-`fill`	| *logical*: If `TRUE` then in case the rows have unequal length, blank fields are implicitly added. See ‘Details’. |
-`strip.white`	| *logical*: Used only when sep has been specified, and allows the stripping of leading and trailing white space from unquoted *character* fields (*numeric* fields are always stripped). See `scan` for further details (including the exact meaning of ‘white space’), remembering that the columns may include the row names. |
-`blank.lines.skip`	| *logical*: if `TRUE` blank lines in the input are ignored. |
-`comment.char`	| *character*: a character vector of length one containing a single character or an empty string. Use `""` to turn off the interpretation of comments altogether. |
-`allowEscapes`	| *logical*: Should C-style escapes such as \n be processed or read verbatim (the default)? Note that if not within quotes these could be interpreted as a delimiter (but not as a comment character). For more details see `scan`. |
-`flush` | *logical*: if `TRUE`, `scan` will flush to the end of the line after reading the last of the fields requested. This allows putting comments after the last field. |
-`stringsAsFactor`s	| *logical*: should character vectors be converted to factors? Note that this is overridden by `as.is` and `colClasses`, both of which allow finer control. |
-`fileEncoding`	| *character string*: if non-empty declares the encoding used on a file (not a connection) so the character data can be re-encoded. See the ‘Encoding’ section of the help for `file`, the ‘R Data Import/Export Manual’ and ‘Note’. |
-`encoding`	| encoding to be assumed for input strings. It is used to mark character strings as known to be in Latin-1 or UTF-8 (see Encoding): it is not used to re-encode the input, but allows R to handle encoded strings in their native encoding (if one of those two). See ‘Value’ and ‘Note’. |
-`text`	| *character string*: if `file` is not supplied and this is, then data are read from the value of text via a text connection. Notice that a literal string can be used to include (small) data sets within R code. |
-`skipNul`	| *logical*: should nuls be skipped? |  
+`file` | Either a path to a file, a connection, or literal data (either a single string or a raw vector). |
+`col_names` | Either `TRUE`, `FALSE` or a *character vector* of column names. If `TRUE`, the first row of the input will be used as the column names, and will not be included in the data frame. If `FALSE`, column names will be generated automatically: `X1`, `X2`, `X3` etc. If `col_names` is a *character vector*, the values will be used as the names of the columns, and the first row of the input will be read into the first row of the output data frame. Missing (`NA`) column names will generate a warning, and be filled in with dummy names `X1`, `X2` etc. Duplicate column names will generate a warning and be made unique with a numeric prefix. |
+`col_types` | One of `NULL`, a `cols()` specification, or a *string*. See `vignette("column-types")` for more details. If `NULL`, all column types will be imputed from the first 1000 rows on the input. This is convenient (and fast), but not robust. If the imputation fails, you'll need to supply the correct types yourself. If a column specification created by `cols()`, it must contain one column specification for each column. If you only want to read a subset of the columns, use `cols_only()`. Alternatively, you can use a compact string representation where each character represents one column: `c = character`, `i = integer`, `n = number`, `d = double`, `l = logical`, `D = date`, `T = date time`, `t = time`, `? = guess`, or `_/-` to skip the column. |
+`locale` | The `locale` controls defaults that vary from place to place. The default locale is US-centric (like R), but you can use `locale()` to create your own locale that controls things like the default time zone, encoding, decimal mark, big mark, and day/month names. |
+`na` | *Character vector* of strings to use for missing values. Set this option to `character()` to indicate no missing values. |
+`skip` | Number of lines to skip before reading data. |
+`n_max` | Maximum number of records to read. |
+`guess_max` | Maximum number of records to use for guessing column types. |
+`progress` | Display a progress bar? By default it will only display in an interactive session and not while knitting a document. The display is updated every 50,000 values and will only display if estimated reading time is 5 seconds or more. The automatic progress bar can be disabled by setting option `readr.show_progress` to `FALSE`. |
+`comment` | A string used to identify comments. Any text after the comment characters will be silently ignored. |  
 
-Any combination of these arguments can be passed the functions. Data that is read in usnig these functions results in a R `data.frame`. You can check what kind of object something is by using the `class()` function. To get additional information on an object use the `str()` function. Finally, the `head()` function can be used to view the first 5 rows of a  `vector`, `matrix`, `table`, `data.frame` or `function`. I have provided examples using these functions below.
-
+Below, I have provided two examples. The first example demonstrates how to read in a text or tab-delimited file that we downloaded from [DataCamp](https://www.datacamp.com/community/tutorials/r-data-import-tutorial).  
 
 ```r
 ## Example 1: read in text file from DataCamp
-dc_txt <- read.table("data/data_camp.txt")
+dc_txt <- readr::read_table("data/data_camp.txt", col_names = FALSE)
+dc_txt
 
 # what type of object is the read in data stored as
 class(dc_txt)
+
+# view the structure of the read in data object
 str(dc_txt)
 
 # view the first few rows of the read in data
 head(dc_txt)
 ```
-  
+The second example demonstrates how to read in a comma-delimited filed we downloaded from the state of California on [adverse event hospitalizations](https://data.chhs.ca.gov/dataset/9638e316-763e-4f69-b827-e9aba51c1f33/resource/d08f328e-0cd9-4df4-92f2-99ae5261b50a/download/ca-oshpd-adveventhospitalizationspsi-county2005-2015q3.csv).  
+
 ```r
 ## Example 2: read in a csv file from the state of California
-ca_hosp_csv <- read.csv("data/ca-oshpd-adveventhospitalizationspsi-county2005-2015q3.csv")
+ca_hosp_csv <- readr::read_csv("data/ca-oshpd-adveventhospitalizationspsi-county2005-2015q3.csv")
 
-# what type of object is the read in data stored as
-class(ca_hosp_csv)
+# view the structure of the read in data object
 str(ca_hosp_csv)
-
-# view the first few rows of the read in data
-head(ca_hosp_csv)
-
-# print the column names
-names(ca_hosp_csv)
 ```
 
-Although we will not be going through an example, the `read.delim()` function can also be used to import tab- and comma-delimited data. This function can be particularly useful when reading in data that uses a delimiter other than a `,` or `\t`.  
+Although we will not be going through an example, the `readr::read_delim()` function can also be used to import tab- and comma-delimited data. This function can be particularly useful when reading in data that uses a delimiter other than a `,` or `\t`.  
+
 
 #### Excel Files  
+When importing Excel files that are not comma-delimited (i.e. .xlsx or .xls), we can use the [`readxl`](https://readxl.tidyverse.org/) package. The parameters that can be passed when reading in data using `readxl::read_excel()` include:  
 
-#### R Data File Formats  
+Argument |                     Definition                      |
+-------- | --------------------------------------------------- |
+`path` | Path to the xls/xlsx file. |
+`sheet` |	Sheet to read. Either a *string* (the name of a sheet), or an *integer* (the position of the sheet). Ignored if the sheet is specified via `range`. If neither argument specifies the sheet, defaults to the first sheet. |
+`range` |	A *cell range* to read from, as described in cell-specification. Includes typical Excel ranges like "B3:D87", possibly including the sheet name like "Budget!B2:G14", and more. Interpreted strictly, even if the range forces the inclusion of leading or trailing empty rows or columns. Takes precedence over `skip`, `n_max` and `sheet`. |
+`col_names`	| `TRUE` to use the first row as column names, `FALSE` to get default names, or a *character vector* giving a name for each column. If user provides `col_types` as a vector, `col_names` can have one entry per column, i.e. have the same length as `col_types`, or one entry per unskipped column. |
+`col_types`	| Either `NULL` to guess all from the spreadsheet or a *character vector* containing one entry per column from these options: "skip", "guess", "logical", "numeric", "date", "text" or "list". If exactly one `col_type` is specified, it will be recycled. The content of a cell in a skipped column is never read and that column will not appear in the data frame output. A list cell loads a column as a list of length 1 vectors, which are typed using the type guessing logic from `col_types = NULL`, but on a cell-by-cell basis. |
+`na` | *Character vector* of strings to interpret as missing values. By default, `readxl` treats blank cells as missing data. |
+`trim_ws` |	Should leading and trailing whitespace be trimmed? |
+`skip` | Minimum number of rows to skip before reading anything, be it column names or data. Leading empty rows are automatically skipped, so this is a lower bound. Ignored if `range` is given. |
+`n_max` |	Maximum number of data rows to read. Trailing empty rows are automatically skipped, so this is an upper bound on the number of rows in the returned tibble. Ignored if range is given. |
+`guess_max` |	Maximum number of data rows to use for guessing column types. | 
+
+Using the function described above, we will read in crime data from the FBI. Notice how we use the `skip` argument below to ensure that the correct column names are used (i.e. that we ignored the note that is included at the beginning of the file).
+
+```r
+# example 3: read in a xls file of FBI crime data
+fbi_crime_xls <- readxl::read_excel("data/US_crime.xls", sheet = 1, col_names = TRUE, skip = 3)
+
+# view the structure of the read in data object
+str(fbi_crime_xls)
+```
+#### SAS and SPSS Files  
+When importing a SAS or SPSS file, we can use the [`haven`](https://haven.tidyverse.org/) package.    
+
+**SAS Data Files**  
+The parameters that can be passed when reading in data using `haven::read_sas()` include:  
+
+Argument |                     Definition                      |
+-------- | --------------------------------------------------- |
+`data_file`, `catalog_file` | Path to data and catalog files. The files are processed with `readr::datasource()`. |
+`encoding`, `catalog_encoding` | The character encoding used for the `data_file` and `catalog_encoding` respectively. A value of `NULL` uses the encoding specified in the file; use this argument to override it if it is incorrect. |
+`cols_only` |	A *character vector* giving an experimental way to read in only specified columns. |
+`data` | Data frame to write. |
+`path` | Path to file where the data will be written. |
+
+Using the function described above, we will read in commuting data. Notice that when using `str()` to view the data you get the same information as was provided when reading in flat files and Excel files. In addition to that information, you also get labels for each of the variables.
+```r
+# example 4: read in a SAS file of commuting data
+comm_sas <- haven::read_sas("data/commute.sas7bdat")
+
+# view the structure of the read in data object
+str(comm_sas)
+```
+
+**SPSS Data Files**  
+The parameters that can be passed when reading in data using `haven::read_spss()` include:  
+
+Argument |                     Definition                      |
+-------- | --------------------------------------------------- |
+`file` | Either a path to a file, a connection, or literal data (either a single string or a raw vector). Files ending in `.gz`, `.bz2`, `.xz`, or `.zip` will be automatically uncompressed. Files starting with `http://`, `https://`, `ftp://`, or `ftps://` will be automatically downloaded. Remote `gz` files can also be automatically downloaded and decompressed. Literal data is most useful for examples and tests. It must contain at least one new line to be recognised as data (instead of a path). |
+`encoding` | The *character encoding* used for the file. The default, `NULL`, use the encoding specified in the file, but sometimes this value is incorrect and it is useful to be able to override it. |
+`user_na` |	If `TRUE` variables with user defined missing will be read into `labelled_spss()` objects. If `FALSE`, the default, user-defined missings will be converted to `NA`. |
+`data` | Data frame to write. |
+`path` | Path to a file where the data will be written. |
+`compress` | If `TRUE`, will compress the file, resulting in a `.zsav` file. |
+
+Using the function described above, we will read in commuting data. Notice that when using `str()` to view the data you get the same information as was provided when reading in flat files and Excel Files. In addition to that information, you also get labels for each of the variables.  
+
+```r
+# example 5: read in a SAS file of commuting data
+depress_sav <- haven::read_sav("data/depress.sav")
+
+# view the structure of the read in data object
+str(depress_sav)
+```
 
 #### JSON Files  
+When importing JSON files we can use the [`xml2`](https://github.com/r-lib/xml2) package. The parameters that can be passed when reading in data using `xml2::read_xml()` include:  
 
-#### XML Files  
+Argument |                     Definition                      |
+-------- | --------------------------------------------------- |
+`x` |	A *string*, a connection, or a raw vector. A *string* can be either a path, a url or literal xml. Urls will be converted into connections either using `base::url` or, if installed, `curl::curl`. Local paths ending in `.gz`, `.bz2`, `.xz`, `.zip` will be automatically uncompressed. If a connection, the complete connection is read into a raw vector before being parsed. |
+`encoding` | Specify a default encoding for the document. Unless otherwise specified XML documents are assumed to be in `UTF-8` or `UTF-16`. If the document is not `UTF-8/16`, and lacks an explicit encoding directive, this allows you to supply a default. |
+`as_html` | Optionally parse an xml file as if it's html. |
+`options` | Set parsing options for the libxml2 parser. |
+`base_url` | When loading from a connection, raw vector or literal html/xml, this allows you to specify a base url for the document. Base urls are used to turn relative urls into absolute urls. |
+`n` | If file is a connection, the number of bytes to read per iteration. Defaults to 64kb. |
+`verbose` | When reading from a slow connection, this prints some output on every iteration so you know its working. |  
 
-#### SAS and SPSS Files  
+Using the function described above, we will import olive data from the [GGobi Book](http://www.ggobi.org/book/).
+
+```r
+# example 6: read in a XML file of olive data
+olive_xml <- xml2::read_xml("data/olive.xml")
+
+# get all the <record>s
+recs <- xml2::xml_find_all(olive_xml, "//record")
+
+# get column names from the two variable descriptions
+cols <- xml2::xml_attr(xml2::xml_find_all(olive_xml,
+                                          "//data/variables/*[self::categoricalvariable or self::realvariable]"), "name")
+
+# this converts each set of <record> columns to a data frame after first converting each row to numeric and assigning names to each column
+olive_xml_dat <- tibble::as_tibble(do.call(rbind, 
+                                           lapply(strsplit(trimws(xml2::xml_text(recs)), 
+                                                           "\ +"), 
+                                                  function(x) {
+                                                    data.frame(rbind(setNames(as.numeric(x),cols)))
+                                                    })))
+
+# then assign the area name column to the tibble
+olive_xml_dat$area_name <- trimws(xml2::xml_attr(recs, "label"))
+
+# view the structure of the read in data object
+str(olive_xml_dat)
+```  
   
-#### Other Files Types  
+#### JSON Files 
+When importing JSON files we can use the [`jsonlite`](https://github.com/jeroen/jsonlite#jsonlite) package. The parameters that can be passed when reading in data using `jsonlite::fromJSON()` include:  
 
- 
+Argument |                     Definition                      |
+-------- | --------------------------------------------------- |
+`txt` | a *JSON string*, *URL* or *file* |
+`simplifyVector` | 	coerce JSON arrays containing only primitives into an atomic vector |
+`simplifyDataFrame` | coerce JSON arrays containing only records (JSON objects) into a data frame |
+`simplifyMatrix` | 	coerce JSON arrays containing vectors of equal mode and dimension into matrix or array |
+`flatten` |	automatically flatten nested data frames into a single non-nested data frame |
+`x` |	the object to be encoded |
+`dataframe` | how to encode `data.frame` objects: must be one of 'rows', 'columns' or 'values' |
+`matrix` | how to encode matrices and higher dimensional arrays: must be one of 'rowmajor' or 'columnmajor' |
+`Date` | how to encode Date objects: must be one of 'ISO8601' or 'epoch' |
+`POSIXt` | how to encode POSIXt (datetime) objects: must be one of 'string', 'ISO8601', 'epoch' or 'mongo' |
+`factor` | how to encode factor objects: must be one of 'string' or 'integer' |
+`complex` | how to encode complex numbers: must be one of 'string' or 'list' |
+`raw`	| how to encode raw objects: must be one of 'base64', 'hex' or 'mongo' |
+`null` | how to encode NULL values within a list: must be one of 'null' or 'list' |
+`na` | how to print NA values: must be one of 'null' or 'string'. Defaults are class specific |
+`auto_unbox` | automatically unbox all atomic vectors of length 1. It is usually safer to avoid this and instead use the unbox function to unbox individual elements. An exception is that objects of class `AsIs` (i.e. wrapped in `I()`) are not automatically unboxed. This is a way to mark single values as length-1 arrays. |
+`digits` | max number of decimal digits to print for numeric values. Use `I()` to specify significant digits. Use `NA` for max precision. |
+`pretty` | adds indentation whitespace to JSON output. Can be `TRUE/FALSE` or a number specifying the number of spaces to indent. See `prettify` |
+`force` | unclass/skip objects of classes with no defined JSON mapping |
 
+Using the function described above, we will read in complaint data.
 
+```r
+# example 7: read in a JSON file of consumer complaints data
+cc_json <- jsonlite::fromJSON("data/consumer_complaint.json", simplifyDataFrame = TRUE)
+
+# view the structure of the read in data object
+str(cc_json)
+```
+  
+#### R Data File Formats
+Sometimes we may want to import data from a `.rds` file. These files are R objects. The parameters that can be passed when reading in data using `read_RDS()` include:  
+
+Argument |                     Definition                      |
+-------- | --------------------------------------------------- |
+`object` | *R object* to serialize. |
+`file` | a connection or the name of the file where the *R object* is saved to or read from. |
+`ascii` | *a logical*. If `TRUE` or `NA`, an `ASCII` representation is written; otherwise (default), a binary one is used. See the comments in the help for save. |
+`version` |	the workspace format version to use. `NULL` specifies the current default version (3). |
+`compress` | *a logical* specifying whether saving to a named file is to use "gzip" compression, or one of "gzip", "bzip2" or "xz" to indicate the type of compression to be used. Ignored if file is a connection. |
+`refhook` |	*a hook function* for handling reference objects. |  
+
+Using the function described above, we will read in air passenger data.
+
+```r
+# example 8: read in a R dataset file
+AirPassengers_rds <- readRDS("data/AirPassengers.rds")
+
+# view the structure of the read in data object
+str(AirPassengers_rds)
+```  
 
 ***  
-#### Database Connections  
+### Database Connections  
 **Resource:** [R-bloggers article](https://www.r-bloggers.com/connecting-r-to-an-oracle-database/) 
 Connecting to an Oracle database using R requires that you have set-up a data source name (or DSN). A DSN is a an alias that provides the necessary information and connection details R needs to connect to a specific data database.  
 
