@@ -9,7 +9,7 @@ This Wiki provides documentation for the 2018 CHCO Research Informatics R Traini
 No prior experience using R is required. The training does assume that participants will have experience using [SAS](https://www.sas.com/en_us/home.html) or [SPSS](https://www.ibm.com/products/spss-statistics) as well as experience analyzing health data stored in an electronic health record (EHR).
 
 ### Goals
-To learn more about how to use R! More specifically, after attending this training participants will have a basic understanding of how to use R to wrangle data that was obtained from an EHR.  
+To learn more about how to use R! After attending this training participants will have a basic understanding of how to use R to wrangle data that was obtained from an EHR.  
 
   
 
