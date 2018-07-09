@@ -1,4 +1,4 @@
-<img align="left" src="https://i.pinimg.com/736x/b1/ef/e5/b1efe54c1cadebad3b069517529c96a7--programming-humor-computer-programming.jpg" width="250" height="450">
+<img align="left" src="https://i.pinimg.com/736x/b1/ef/e5/b1efe54c1cadebad3b069517529c96a7--programming-humor-computer-programming.jpg" width="300" height="500">
 
 ## CHCO-R-training Wiki
 
