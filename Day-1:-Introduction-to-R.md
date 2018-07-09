@@ -169,8 +169,7 @@ library(swirl)
 swirl() 
 ```   
 
-After you have selected the **"R Programming Alt"** lesson, you will see 15 different selections. Today, we will focus on completing the following lessons in this order:  
-  - [ ] Workspace and Files  
+After you have selected the **"R Programming Alt"** lesson, you will see 12 different selections. Today, we will focus on completing the following lessons in this order:  
   - [ ] Basic Building Blocks  
   - [ ] Sequence of Numbers  
   - [ ] Logic  
