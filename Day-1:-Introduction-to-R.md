@@ -167,6 +167,18 @@ Please follow the steps that are described below.
 # start swirl
 library(swirl)
 swirl() 
+```
+
+NOTE. If you are having trouble installing the full set of `swirl()` classes, it is recommend that you instead install each of the course individually. The code for how to do this is shown below.  
+
+```R
+# install an individual course
+install_from_swirl("R Programming Alt")
+install_from_swirl("Data Analysis")
+install_from_swirl("Exploratory Data Analysis")
+install_from_swirl("Mathematical Biostatistics Boot Camp")
+install_from_swirl("Getting and Cleaning Data")
+install_from_swirl("Regression Models")
 ```   
 
 After you have selected the **"R Programming Alt"** lesson, you will see 12 different selections. Today, we will focus on completing the following lessons in this order:  
