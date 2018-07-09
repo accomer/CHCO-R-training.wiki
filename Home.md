@@ -1,6 +1,7 @@
+## CHCO-R-training Wiki
+
 <img align="left" src="https://i.pinimg.com/736x/b1/ef/e5/b1efe54c1cadebad3b069517529c96a7--programming-humor-computer-programming.jpg" width="300" height="500">
 
-## CHCO-R-training Wiki
 
 ### Purpose
 This Wiki provides documentation for the 2018 CHCO Research Informatics R Training. To navigate to the different resources used in the training, see the sidebar. This training is meant to provide a brief, but detailed introduction into the R programming language. 
