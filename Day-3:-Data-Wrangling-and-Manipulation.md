@@ -1,6 +1,6 @@
 ## CHCO R Training - DAY 3
 ***  
-Today's training will focus on how to wrangle and manipulate data using RStudio.   
+Today's training will focus on how to query a database from RStudio. We will then review how to wrangle and manipulate data using RStudio. To better understand how to manipulate your data, we are now going to review the functions available in the `tidyr` and `dplyr` packages. As with other packages we have reviewed, these packages are part of the [`tidyverse`](https://www.tidyverse.org/).    
 ***  
  
 ## Schedule  
@@ -113,7 +113,7 @@ INNER JOIN clarity.zc_sex_2 sex ON pat.sex_c=sex.sex_2_c;"
 patient_demo <- tibble::as_tibble(DBI::dbGetQuery(con, demo_query))
 ``` 
 
-Alternatively, in preparation for the section on [Reproducible Research](#reproducible-research), I have included a sample of code below that runs the same query in the prior example, but does this directly from the web.  
+Alternatively, I have included a sample of code below that runs the same query in the prior example, but does this directly from the web.  
 
 ```r
 # parse query from GitHub Gist and save it as a variable
