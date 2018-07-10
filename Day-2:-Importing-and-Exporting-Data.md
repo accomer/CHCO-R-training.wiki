@@ -43,7 +43,7 @@ From yesterday's swirl lessions you should have learned the following (copied fr
     * Type the name of any variable or data object to print it      
 
   - [X] **Sequence of Numbers**  
-    * `1:20`, `seq(1, 20)`, `1:length(1:20)`, `seq(along.with = 1:20)`, or `seq(1:20)` creates a sequence of numbers from 1-20 . 
+    * `1:20`, `seq(1, 20)`, `1:length(1:20)`, `seq(along.with = 1:20)`, or `seq(1:20)` creates a sequence of numbers from 1-20  
     * `rep(c(0, 1, 2), times = 10)` creates a vector that contains 10 repetitions of the vector `(0, 1, 2)`  
     * `rep(c(0, 1, 2), each = 10)` creates a vector of 10 zeros, 10 ones, and 10 twos  
     * `length(variable)` returns the number of items in a list 
@@ -59,7 +59,7 @@ From yesterday's swirl lessions you should have learned the following (copied fr
 
   - [X] **Subsetting Vectors** 
     * `paste()` concatenates vectors 
-    * `x[1:10]` returns the first 10 times in x  
+    * `x[1:10]` returns the first 10 items in x  
     * `is.na()` returns the locations of NAs in a vector  
 
   - [X] **Matrices and Data Frames**  
