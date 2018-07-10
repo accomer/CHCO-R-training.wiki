@@ -1,6 +1,6 @@
 # CHCO R Training - DAY 2
 ***  
-Today's training will focus on how to import and export data using RStudio. We will also spend time learning how to set-up a database connection and query the database directly from R.   
+Today's training will focus on how to import and export data using RStudio. We will also spend time learning how to set-up a database connection and query the database directly from RStudio.   
 ***  
  
 ### Schedule   
@@ -23,7 +23,7 @@ Today's training will focus on how to import and export data using RStudio. We w
 
 ***  
 ### Brief Review  
-From yesterday's swirl sessions you should have learned the following (copied from the swirl lessons):  
+From yesterday's swirl lessions you should have learned the following (copied from the swirl lessons):  
   - [X] **Workspace and Files**  
     * Type `getwd()` to determine the current working directory  
     * Type `setwd(directory)` to set your working directory   
@@ -75,7 +75,7 @@ For a review on any of the data structures that are available in R, please see [
 
 ***  
 ### Reading and Writing Data  
-In data science and related fields, one of the most common tasks we perform is importing data. In R, there are many ways that one can do this. Today, we will focus on the following:  
+In data science and related fields, one of the most common tasks we perform is importing data. In R, there are many ways to do this. Today, we will focus on the following:  
   * **[Flat Files](#flat-files):** text (`.txt`) and comma- or tab-delimited files  
   * **[Excel Files](#excel-files):** `.xls` and `.xlsx` files  
   * **[SAS and SPSS Files](#sas-and-spss-files)**   
@@ -92,7 +92,7 @@ The code shown below is part of an R Notebook file. Please access the code via [
 
 #### Set-up Environment  
 ##### Create Data  
-Prior to beginning the tutorial we need to create some data that we can use to practice importing. To do this, we will download data directly from a bunch of free sources on the web. 
+Prior to beginning the tutorial we need to create some data. To do this, we will download data directly from a bunch of free online sources. 
 
 ```r
 # create a new directory in current working directory to write data to
@@ -134,7 +134,7 @@ download.file(url="http://www.ggobi.org/book/data/olive.xml",
 ```
   
 ##### Install Packages  
-Lucky for us, most of the libraries that we need for reading in data are available as part of the  [`tidyverse`](https://www.tidyverse.org/). The `tidyverse` are a set of R packages that have been specifically designed for data science. Please see this [website](https://www.tidyverse.org/packages/) for a list of packages that are available. 
+Lucky for us, most of the libraries that we need for reading in data are available as part of the [`tidyverse`](https://www.tidyverse.org/). The `tidyverse` are a set of R packages that have been specifically designed for data science. Please see this [website](https://www.tidyverse.org/packages/) for a list of packages that are available. 
 
 ```r
 # check if you already installed the package
@@ -200,7 +200,7 @@ ca_hosp_csv <- readr::read_csv("data/ca-oshpd-adveventhospitalizationspsi-county
 str(ca_hosp_csv)
 ```
 
-Although we will not be going through an example, the `readr::read_delim()` function can also be used to import tab- and comma-delimited data. This function can be particularly useful when reading in data that uses a delimiter other than a `,` or `\t`.  
+The `readr::read_delim()` function can also be used to import tab- and comma-delimited data. This function can be particularly useful when reading in data that uses a delimiter other than a `,` or `\t`.  
 
 ##### Exporting Data  
 To export a flat file, we can use the `read.table()` function. To investigate the parameters this function takes, type `?read.table()` into the console. You should see a bunch of helpful information in the **Viewer Console**. The following arguments can be passed to this function:  
@@ -220,7 +220,7 @@ Argument |                     Definition                      |
 `qmethod` | a *character string* specifying how to deal with embedded double quote characters when quoting strings. Must be one of "escape" (default for `write.table`), in which case the quote character is escaped in C style by a backslash, or "double" (default for `write.csv` and `write.csv2`), in which case it is doubled. You can specify just the initial letter. |
 `fileEncoding` | *character string*: if non-empty declares the encoding to be used on a file (not a connection) so the character data can be re-encoded as they are written. See `file`. |  
 
-We will now write the first flat text file we read in to disc using the following code.  
+We will now write the flat files we imported above to disc using the following code.  
 ```r
 # write data from example 1 to disc
 write.table(dc_txt,
@@ -283,7 +283,7 @@ Argument |                     Definition                      |
 `borderStyle` | Border line style. |
 `keepNA` | If `TRUE`, `NA` values are converted to #N/A in Excel else `NA` cells will be empty. Defaults to `FALSE`. |
 
-We will now write the Excel file we read in to disc using the following code.  
+We will now write the Excel file we imported above to disc using the following code.  
 ```r
 # install and load needed package
 if(!any(grepl("openxlsx", installed.packages()))){
@@ -336,7 +336,7 @@ Argument |                     Definition                      |
 `data` | *Data frame* to write. |
 `path` | Path to file where the data will be written. | 
 
-We will now write the SAS file we read in to disc using the following code.  
+We will now write the SAS file we imported above to disc using the following code. 
 ```{r}
 # write data from example 4 to disc
 haven::write_sas(comm_sas, "data/commute_out.sas7bdat")
@@ -378,7 +378,7 @@ Argument |                     Definition                      |
 `path` | Path to a file where the data will be written. |
 `compress` | If `TRUE`, will compress the file, resulting in a `.zsav` file. | 
 
-We will now write the SAS file we read in to disc using the following code.  
+We will now write the SAS file we imported above to disc using the following code. 
 ```r
 # write data from example 4 to disc
 haven::write_sav(depress_sav, "data/depress_out.sav")
@@ -435,7 +435,7 @@ Argument |                     Definition                      |
 `x` | A document or node to write to disk. It's not possible to save nodesets containing more than one node. |
 `file` | Path to file or connection to write to. |
 
-We will now write the XML file we read in to disc using the following code. 
+We will now write the XML file we imported above to disc using the following code.
  
 ```r
 # write data from example 6 to disc
@@ -483,7 +483,7 @@ str(cc_json)
 ##### Exporting Data  
 To export a JSON file, we can use the `jsonlite::toJSON()` function. To investigate the parameters this function takes, type `?jsonlite::toJSON()` into the console. You should see a bunch of helpful information in the **Viewer Console**. The arguments listed for importing JSON data can also be passed to this function.   
 
-We will now write the JSON file we read in to disc using the following code.
+We will now write the JSON file we imported above to disc using the following code.
   
 ```r
 # write data from example 7 to disc
@@ -518,7 +518,7 @@ str(AirPassengers_rds)
 ##### Exporting Data  
 To export data to an RData set, we can use the `writeRDS()` function. To investigate the parameters this function takes, type `?writeRDS()` into the console. You should see a bunch of helpful information in the **Viewer Console**. The arguments listed for `readRDS()` can also be passed to this function.  
 
-We will now write the air passengers data file we read in to disc using the following code.
+We will now write the air passengers data file we imported above in to disc using the following code.
   
 ```r
 # write data from example 8 to disc
