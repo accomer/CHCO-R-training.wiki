@@ -133,7 +133,7 @@ This [GitHub Gist](https://gist.github.com/callahantiff/554615da9d65cc868adae04a
 
 ***  
 #### Manipulating Query Results  
-To better understand how to manipulate your data, we are now going to review the functions available in the `tidyr` and `dplyr` packages. As with other packages we have reviewed, these packages are part of the [`tidyverse`](https://www.tidyverse.org/). To help ensure that I am covering the most relevant information on these topics, we will expand on information that was covered in the [**Getting and Cleaning Data**](https://github.com/swirldev/swirl_courses/tree/master/Getting_and_Cleaning_Data) swirl lesson.  
+To better understand how to manipulate your data, we are now going to review the functions available in the `tidyr` and `dplyr` packages. As with other packages we have reviewed, these packages are part of the [`tidyverse`](https://www.tidyverse.org/). To help ensure that I am covering the most relevant information on these topics, we will expand on information that was introduced in the [**Getting and Cleaning Data**](https://github.com/swirldev/swirl_courses/tree/master/Getting_and_Cleaning_Data) swirl lesson.  
 
 **Manipulating Data with `dplyr`**  
 `dplyr` is a fast and powerful R package written by Hadley Wickham and Romain Francois. The handy thing about this package is that it has been designed in such a way that a few tools can be applied to data frames, data tables, databases and multidimensional arrays. The first function from this library that you will be introduced to is `dplyr::tbl_df`. This function creates a `tibble`, which is similar to a `data.frame`, but has additional features that make them easier to use.    
