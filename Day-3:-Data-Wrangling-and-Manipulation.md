@@ -125,7 +125,11 @@ collapse=" "))
 patient_demo <- DBI::dbGetQuery(con, demo_query)
 ```
 
-This [GitHub Gist](https://gist.github.com/callahantiff/554615da9d65cc868adae04a79e5b373) contains several example queries for you to examine when thinking about constructing your own queries.  
+This [GitHub Gist](https://gist.github.com/callahantiff/554615da9d65cc868adae04a79e5b373) contains several example queries for you to examine when thinking about constructing your own queries. Specifically, it contains queries for extracting:
+* [Diagnoses](https://gist.githubusercontent.com/callahantiff/554615da9d65cc868adae04a79e5b373/raw/9efe9ce39d99870cac9f06b99d90eb6a3c68fae6/CLTST_Queries_Diagnoses.sql)  
+* [Flowsheet Vitals](https://gist.githubusercontent.com/callahantiff/554615da9d65cc868adae04a79e5b373/raw/9efe9ce39d99870cac9f06b99d90eb6a3c68fae6/CLTST_Queries_FlowSheet.sql)  
+* [Medications](https://gist.githubusercontent.com/callahantiff/554615da9d65cc868adae04a79e5b373/raw/9efe9ce39d99870cac9f06b99d90eb6a3c68fae6/CLTST_Queries_Medications.sql)  
+  
 
 ***  
 #### Manipulating Query Results  
@@ -135,7 +139,7 @@ To better understand how to manipulate your data, we are now going to review the
 `dplyr` is a fast and powerful R package written by Hadley Wickham and Romain Francois. The handy thing about this package is that it has been designed in such a way that a few tools can be applied to data frames, data tables, databases and multidimensional arrays. The first function from this library that you will be introduced to is `dplyr::tbl_df`. This function creates a `tibble`, which is similar to a `data.frame`, but has additional features that make them easier to use.    
 
 From the "Introduction to dplyr" vignette written by the package authors, "The dplyr philosophy is to have small functions that each do one thing well." `dplyr` supplies several key functions that cover most data manipulation tasks: `select()`, `filter()`, `arrange()`, `mutate()`, `summarize()`, and `group_by()`. To explore what each of these functions do, use the `?select` command. A brief synopsis of each of these functions is provided below.   
-  * `select()` - this function works the same way as it does when querying a relational database . 
+  * `select()` - this function works the same way as it does when querying a relational database  
 ```r
 # convert R dataset `iris` to a `tibble::as_tibble` and select columns that are related to flower petals
 iris %>% tibble::as_tibble() %>% dplyr::select(starts_with("Petal"))
