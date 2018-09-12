@@ -116,7 +116,7 @@ patient_demo <- tibble::as_tibble(DBI::dbGetQuery(con, demo_query))
 Alternatively, I have included a sample of code below that runs the same query in the prior example, but does this directly from the web.  
 
 ```r
-# parse query from GitHub Gist and save it as a variable
+# parse query from [GitHub Gist](https://gist.github.com/callahantiff/554615da9d65cc868adae04a79e5b373/raw/CLTST_Queries_Demographics.sql) and save it as a variable
 demo_query <- gsub(".*/  ", "",
 paste0(readLines("https://gist.github.com/callahantiff/554615da9d65cc868adae04a79e5b373/raw/CLTST_Queries_Demographics.sql"),
 collapse=" "))
