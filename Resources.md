@@ -11,6 +11,7 @@ This Wiki page provides links to useful resources spanning topics from downloadi
   * [R Style Guide](http://adv-r.had.co.nz/Style.html)  
   * [R Documentation](http://www.rdocumentation.org/)  
   * [R Markdown Cheetsheet](https://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf)  
+  * [R Cheatsheets](https://www.rstudio.com/resources/cheatsheets/)  
 
 ### Books  
   * [An Introduction to R](http://cran.r-project.org/doc/manuals/R-intro.pdf)  
